@@ -19,9 +19,10 @@
     "launch:build": "pnpm launch:render && pnpm launch:audio:cues && pnpm launch:audio:mix && pnpm launch:audio:mux",
     "og:render": "pnpm fonts && remotion render OgVideo out/og.mp4 --crf=24 --pixel-format=yuv420p --muted --overwrite",
     "buildozify:capture": "node scripts/buildozify-capture.mjs",
-    "buildozify:music": "python3 -I scripts/buildozify-music.py",
+    "buildozify:music": "python3 -I scripts/buildozify-music.py && python3 -I scripts/buildozify-music.py 49.4 9.4 44.6 music-story.wav",
     "buildozify:studio": "remotion studio src/buildozify/index.ts",
-    "buildozify:render": "remotion render src/buildozify/index.ts BuildozifyHype out/buildozify-hype-16x9.mp4 --crf=18 && remotion render src/buildozify/index.ts BuildozifyHypeVertical out/buildozify-hype-9x16.mp4 --crf=18"
+    "buildozify:render": "remotion render src/buildozify/index.ts BuildozifyHype out/buildozify-hype-16x9.mp4 --crf=18 && remotion render src/buildozify/index.ts BuildozifyHypeVertical out/buildozify-hype-9x16.mp4 --crf=18 && remotion render src/buildozify/index.ts BuildozifyStory out/buildozify-story-16x9.mp4 --crf=18 && remotion render src/buildozify/index.ts BuildozifyStoryVertical out/buildozify-story-9x16.mp4 --crf=18",
+    "buildozify:voice": "python3 scripts/buildozify-voice.py"
   },
   "dependencies": {
     "@remotion/cli": "4.0.536",

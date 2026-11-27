@@ -15,13 +15,17 @@ import numpy as np
 SR = 48000
 BPM = 120
 BEAT = 60 / BPM
-LENGTH = 24.0
-# Seconds, matching src/buildozify/timeline.ts.
-DROP = 10.0  # the send click lands here; the beat comes in
-END = 20.0  # the end card: the beat stops, the pad rings out
+import sys
+
+# Seconds, matching src/buildozify/timeline.ts (hype) or story.ts (story):
+#   python3 -I scripts/buildozify-music.py [LENGTH DROP END OUT]
+LENGTH = float(sys.argv[1]) if len(sys.argv) > 1 else 24.0
+DROP = float(sys.argv[2]) if len(sys.argv) > 2 else 10.0  # the beat comes in
+END = float(sys.argv[3]) if len(sys.argv) > 3 else 20.0  # beat stops, pad rings out
+NAME = sys.argv[4] if len(sys.argv) > 4 else "music.wav"
 
 root = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-out = os.path.join(root, "public", "buildozify", "music.wav")
+out = os.path.join(root, "public", "buildozify", NAME)
 
 n = int(SR * LENGTH)
 t = np.arange(n) / SR

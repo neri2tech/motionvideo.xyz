@@ -8,12 +8,21 @@ without the MotionVideo brand font.
 | --- | --- | --- |
 | `BuildozifyHype` | 1920x1080 | 24 s |
 | `BuildozifyHypeVertical` | 1080x1920 | 24 s |
+| `BuildozifyStory` | 1920x1080 | 49 s, with voiceover |
+| `BuildozifyStoryVertical` | 1080x1920 | 49 s, with voiceover |
+
+`BuildozifyHype` is a fast kinetic-type cut (problem, prompt, app montage,
+publish, logo). `BuildozifyStory` is a narrated feature film: apps you can
+build (SaaS, school management, mobile), high security, full AI SEO and
+backlinks, custom domain and business email, and paying for credits with
+mobile money, M-Pesa or card. Its cut is in `story.ts`.
 
 ## Build
 
 ```sh
 pnpm buildozify:capture   # Playwright: composer typing stills + 9 starter apps, desktop and phone
-pnpm buildozify:music     # writes public/buildozify/music.wav (synthesised, no samples)
+pnpm buildozify:music     # writes the two music beds (synthesised, no samples)
+pnpm buildozify:voice     # re-voices public/buildozify/vo from vo/lines.json (Kokoro, see the script)
 pnpm buildozify:studio    # preview
 pnpm buildozify:render    # out/buildozify-hype-16x9.mp4 and out/buildozify-hype-9x16.mp4
 ```
