@@ -8,6 +8,8 @@ import { BuildozifyPremium } from "./Premium";
 import { DURATION as PREMIUM_DURATION } from "./premium";
 import { BuildozifyEveryone } from "./Everyone";
 import { DURATION as EVERYONE_DURATION } from "./everyone";
+import { BuildozifyCrew } from "./Crew";
+import { DURATION as CREW_DURATION } from "./crew";
 
 export const BuildozifyRoot = () => (
   <Folder name="buildozify">
@@ -47,5 +49,7 @@ export const BuildozifyRoot = () => (
       width={1080}
       height={1920}
     />
+    <Composition id="BuildozifyCrew" component={BuildozifyCrew} durationInFrames={CREW_DURATION} fps={FPS} width={1920} height={1080} />
+    <Composition id="BuildozifyCrewVertical" component={BuildozifyCrew} durationInFrames={CREW_DURATION} fps={FPS} width={1080} height={1920} />
   </Folder>
 );

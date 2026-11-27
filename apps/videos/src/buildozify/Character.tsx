@@ -10,13 +10,13 @@ import type { ReactNode } from "react";
 export type Look = {
   skin: string;
   hair: string;
-  style: "gele" | "afro" | "bun" | "fade" | "braids" | "grey";
+  style: "gele" | "afro" | "bun" | "fade" | "braids" | "grey" | "chef";
   top: string;
   /** Second colour of the outfit: pattern, collar, lapel, hoodie strings. */
   trim: string;
   bottom: string;
   shoes: string;
-  outfit: "wrapper" | "hoodie" | "tee" | "shirt" | "blazer" | "suit";
+  outfit: "wrapper" | "hoodie" | "tee" | "shirt" | "blazer" | "suit" | "apron";
   glasses?: boolean;
   beard?: boolean;
   headphones?: boolean;
@@ -97,6 +97,19 @@ const HairFront = ({ look }: { look: Look }) => {
       return <path d="M100,186 C96,92 160,70 200,70 C246,70 306,92 300,186 C282,128 232,112 200,112 C164,112 118,128 100,186 Z" fill={h} />;
     case "fade":
       return <path d="M106,170 C104,96 160,74 200,74 C244,74 298,96 294,170 C280,122 240,108 200,108 C160,108 122,122 106,170 Z" fill={h} />;
+    case "chef":
+      // short hair under a tall, puffy chef's hat
+      return (
+        <g>
+          <path d="M106,170 C104,110 150,92 200,92 C250,92 296,110 294,170 C280,134 240,124 200,124 C160,124 120,134 106,170 Z" fill={h} />
+          <rect x={118} y={78} width={164} height={52} rx={14} fill="#fff" stroke="#e6e1da" strokeWidth={4} />
+          <circle cx={140} cy={44} r={44} fill="#fff" />
+          <circle cx={200} cy={22} r={52} fill="#fff" />
+          <circle cx={260} cy={44} r={44} fill="#fff" />
+          <rect x={112} y={40} width={176} height={60} fill="#fff" />
+          <path d="M150,84 L150,126 M200,84 L200,126 M250,84 L250,126" stroke="#ece6de" strokeWidth={4} />
+        </g>
+      );
     case "grey":
       return (
         <g fill={h}>
@@ -216,6 +229,15 @@ const Body = ({ look }: { look: Look }) => {
           <path d="M178,340 L174,410 M222,340 L226,410" stroke={look.trim} strokeWidth={6} strokeLinecap="round" />
           <rect x={140} y={480} width={120} height={70} rx={20} fill={shade(look.top, 0.88)} />
           <path d="M120,330 L132,600 M280,330 L268,600" stroke={look.trim} strokeWidth={16} strokeLinecap="round" opacity={0.85} />
+        </g>
+      ) : null}
+      {look.outfit === "apron" ? (
+        <g>
+          <path d="M150,330 L250,330 L262,600 C220,612 180,612 138,600 Z" fill="#fff" />
+          <path d="M150,330 C150,300 170,296 176,300 M250,330 C250,300 230,296 224,300" stroke="#fff" strokeWidth={8} fill="none" />
+          <rect x={170} y={470} width={60} height={46} rx={10} fill="none" stroke={look.trim} strokeWidth={5} />
+          <path d="M120,440 L150,440 M250,440 L280,440" stroke="#fff" strokeWidth={10} strokeLinecap="round" />
+          <circle cx={200} cy={390} r={16} fill={look.trim} opacity={0.9} />
         </g>
       ) : null}
       {look.outfit === "tee" ? <path d="M160,306 Q200,336 240,306" stroke={look.trim} strokeWidth={10} fill="none" strokeLinecap="round" /> : null}

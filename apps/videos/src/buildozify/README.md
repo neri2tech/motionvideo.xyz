@@ -14,6 +14,8 @@ without the MotionVideo brand font.
 | `BuildozifyPremiumVertical` | 1080x1920 | 49 s, with voiceover |
 | `BuildozifyEveryone` | 1920x1080 | 59 s, cartoon story with voices |
 | `BuildozifyEveryoneVertical` | 1080x1920 | 59 s, cartoon story with voices |
+| `BuildozifyCrew` | 1920x1080 | 43 s, robot-crew story with voices |
+| `BuildozifyCrewVertical` | 1080x1920 | 43 s, robot-crew story with voices |
 
 `BuildozifyHype` is a fast kinetic-type cut (problem, prompt, app montage,
 publish, logo). `BuildozifyStory` is a narrated feature film: apps you can
@@ -41,6 +43,17 @@ from the audio (`scripts/buildozify-mouth.py` writes `everyone-mouth.ts`), next
 to what they built. Then they gather, the narrator names them, and it ends on
 "BuilDozify is for everyone" and the logo. Lines and voices are in
 `public/buildozify/vo-everyone/lines.json`; the cut is in `everyone.ts`.
+
+`BuildozifyCrew` ("Kemi's Bakery") is a story: Kemi bakes the best bread in
+Lagos but has no website. One night she describes her app to BuilDozify, and
+out of the laptop rolls the crew, five bulldozer robots in hard hats (Plan,
+Design, Code, Test, Grow). They build the app on a construction site (wireframe,
+colour, content, security scan, Google), one jumps on Publish, the app rockets
+into the dawn on kemisbakery.com, and by morning orders pour in, paid with
+MoMo, M-Pesa and card. Ends on "What will you build?" and the logo. Voices are
+in `public/buildozify/vo-crew` (lip sync: `buildozify-mouth.py vo-crew
+crew-mouth`); the robots' chirps, the order ding and the rocket are synthesised
+by `scripts/buildozify-crew-sfx.py`. The cut is in `crew.ts`.
 
 ## Build
 

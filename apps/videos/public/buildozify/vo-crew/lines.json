@@ -1,0 +1,11 @@
+[
+  { "who": "narrator", "voice": "am_michael", "text": "Meet Kemi. She bakes the best bread in Lagos, but her bakery has no website." },
+  { "who": "kemi", "voice": "af_bella", "text": "My customers keep asking me. Can we order online?" },
+  { "who": "narrator", "voice": "am_michael", "text": "So tonight, she tells Build-Dozify exactly what she needs." },
+  { "who": "narrator", "voice": "am_michael", "text": "And the crew clocks in." },
+  { "who": "narrator", "voice": "am_michael", "text": "Planned. Designed. Coded. Tested and secured. Even ready for Google." },
+  { "who": "narrator", "voice": "am_michael", "text": "One click, and it's live, on her very own domain." },
+  { "who": "kemi", "voice": "af_bella", "text": "Fifty orders before breakfast? And they all paid with mobile money!" },
+  { "who": "narrator", "voice": "am_michael", "text": "Whatever you're dreaming of, the crew is ready." },
+  { "who": "narrator", "voice": "am_michael", "text": "Build-Dozify. Describe it. Build it. Launch it." }
+]

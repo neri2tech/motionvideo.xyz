@@ -346,7 +346,7 @@ const Stop = ({ who, groundY }: { who: Who; groundY: number }) => {
   );
 };
 
-const Chip = ({ t, color, children, style, size }: { t: number; color: string; children: ReactNode; style: CSSProperties; size: number }) => {
+export const Chip = ({ t, color, children, style, size }: { t: number; color: string; children: ReactNode; style: CSSProperties; size: number }) => {
   const { fps } = useVideoConfig();
   const s = spring({ frame: t, fps, config: { damping: 12, stiffness: 170 } });
   if (t < 0) return null;
@@ -377,7 +377,7 @@ const Chip = ({ t, color, children, style, size }: { t: number; color: string; c
 };
 
 /** A speech bubble whose words appear as they are spoken. */
-const Bubble = ({ p, on, text, style, tail, size }: { p: number; on: number; text: string; style: CSSProperties; tail: "down" | "left"; size: number }) => {
+export const Bubble = ({ p, on, text, style, tail, size }: { p: number; on: number; text: string; style: CSSProperties; tail: "down" | "left"; size: number }) => {
   const words = text.split(" ");
   const shown = Math.ceil(p * words.length);
   return (
@@ -467,7 +467,7 @@ const Laptop = ({ width, url, children }: { width: number; url: string; children
   );
 };
 
-const Phone = ({ height, children }: { height: number; children: ReactNode }) => {
+export const Phone = ({ height, children }: { height: number; children: ReactNode }) => {
   const w = (height * 390) / 844;
   const bezel = height * 0.02;
   return (
