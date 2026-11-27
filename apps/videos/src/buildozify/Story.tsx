@@ -537,7 +537,7 @@ const Prompt = () => {
 
 /* ----------------------------------------------------------------- apps */
 
-const SchoolMock = ({ width }: { width: number }) => {
+export const SchoolMock = ({ width }: { width: number }) => {
   const f = useCurrentFrame();
   const u = width / 1440;
   const stat = (label: string, value: string, tint: string) => (

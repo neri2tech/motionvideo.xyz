@@ -1,0 +1,12 @@
+[
+  { "who": "narrator", "voice": "af_heart", "text": "Everyone has something to build." },
+  { "who": "amaka", "voice": "af_bella", "text": "I sell fabrics at the market. Now my shop is online, and my customers pay with mobile money." },
+  { "who": "tunde", "voice": "am_puck", "text": "I'm a student. I built my final-year project in one afternoon, and it looks amazing." },
+  { "who": "zara", "voice": "af_sarah", "text": "I'm a developer. The AI agents write the code with me, so I ship ten times faster." },
+  { "who": "kwame", "voice": "am_fenrir", "text": "I'm an SEO expert. AI SEO and backlinks push my clients to the top of Google." },
+  { "who": "ife", "voice": "af_kore", "text": "I build websites for my clients. Their own domain, business email, and I get paid on time." },
+  { "who": "mensah", "voice": "bm_george", "text": "Our school built its own management system. Attendance, fees, and parent logins, all in one place." },
+  { "who": "narrator", "voice": "af_heart", "text": "Vendors and students. Developers and experts. Agencies, companies, and institutions." },
+  { "who": "narrator", "voice": "af_heart", "text": "Build-Dozify is for everyone." },
+  { "who": "narrator", "voice": "af_heart", "text": "Describe it. Build it. Launch it." }
+]

@@ -12,6 +12,8 @@ without the MotionVideo brand font.
 | `BuildozifyStoryVertical` | 1080x1920 | 49 s, with voiceover |
 | `BuildozifyPremium` | 1920x1080 | 49 s, with voiceover |
 | `BuildozifyPremiumVertical` | 1080x1920 | 49 s, with voiceover |
+| `BuildozifyEveryone` | 1920x1080 | 59 s, cartoon story with voices |
+| `BuildozifyEveryoneVertical` | 1080x1920 | 59 s, cartoon story with voices |
 
 `BuildozifyHype` is a fast kinetic-type cut (problem, prompt, app montage,
 publish, logo). `BuildozifyStory` is a narrated feature film: apps you can
@@ -29,6 +31,16 @@ logo. The voice (`public/buildozify/vo-premium`) is cleaned with
 `scripts/buildozify-voice-polish.sh` (trim, rumble cut, warmth and presence
 EQ, de-ess, compression, short room, -16 LUFS) and sits over a quiet ambient
 bed that ducks under it. Its cut is in `premium.ts`.
+
+`BuildozifyEveryone` is a cartoon story, "BuilDozify is for everyone". The
+camera walks down one sunny street and stops at six people drawn in SVG
+(`Character.tsx`): Amaka the market vendor, Tunde the student, Zara the
+developer, Kwame the SEO expert, Ife the freelance agency and Dr. Mensah the
+school principal. Each speaks their own line in their own voice, lip-synced
+from the audio (`scripts/buildozify-mouth.py` writes `everyone-mouth.ts`), next
+to what they built. Then they gather, the narrator names them, and it ends on
+"BuilDozify is for everyone" and the logo. Lines and voices are in
+`public/buildozify/vo-everyone/lines.json`; the cut is in `everyone.ts`.
 
 ## Build
 

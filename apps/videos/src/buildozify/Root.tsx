@@ -6,6 +6,8 @@ import { BuildozifyStory } from "./Story";
 import { DURATION as STORY_DURATION } from "./story";
 import { BuildozifyPremium } from "./Premium";
 import { DURATION as PREMIUM_DURATION } from "./premium";
+import { BuildozifyEveryone } from "./Everyone";
+import { DURATION as EVERYONE_DURATION } from "./everyone";
 
 export const BuildozifyRoot = () => (
   <Folder name="buildozify">
@@ -32,6 +34,15 @@ export const BuildozifyRoot = () => (
       id="BuildozifyPremiumVertical"
       component={BuildozifyPremium}
       durationInFrames={PREMIUM_DURATION}
+      fps={FPS}
+      width={1080}
+      height={1920}
+    />
+    <Composition id="BuildozifyEveryone" component={BuildozifyEveryone} durationInFrames={EVERYONE_DURATION} fps={FPS} width={1920} height={1080} />
+    <Composition
+      id="BuildozifyEveryoneVertical"
+      component={BuildozifyEveryone}
+      durationInFrames={EVERYONE_DURATION}
       fps={FPS}
       width={1080}
       height={1920}
