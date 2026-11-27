@@ -45,10 +45,10 @@ import { SHOT, T } from "./timeline";
  * and business email; "Your idea, live."; the mark assembles.
  *
  * Every frame is a pure function of time. Renders at 1920x1080
- * (BuldozifyHype) and 1080x1920 (BuldozifyHypeVertical); each scene lays
+ * (BuildozifyHype) and 1080x1920 (BuildozifyHypeVertical); each scene lays
  * itself out for the frame it is given.
  */
-export const BuldozifyHype = () => (
+export const BuildozifyHype = () => (
   <AbsoluteFill style={{ fontFamily: FONT, background: "#fff" }}>
     <Backdrop />
     <Sequence from={T.hook} durationInFrames={T.nowWhat - T.hook} name="Hook">
@@ -482,7 +482,7 @@ const Montage = () => {
           {portrait ? (
             <PhoneFrame src={phone} height={1340} />
           ) : (
-            <BrowserFrame src={desk} width={1440} url={`${app.name}.buldozify.cc`} />
+            <BrowserFrame src={desk} width={1440} url="buildozify.com" />
           )}
         </div>
       </AbsoluteFill>

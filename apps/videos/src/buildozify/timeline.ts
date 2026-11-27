@@ -1,6 +1,6 @@
 /**
- * The cut of BuldozifyHype, in frames at 30 fps. 120 BPM, so a beat is 15
- * frames; scripts/buldozify-music.py drops the beat at DROP / 30 s and rings
+ * The cut of BuildozifyHype, in frames at 30 fps. 120 BPM, so a beat is 15
+ * frames; scripts/buildozify-music.py drops the beat at DROP / 30 s and rings
  * the bell at LOGO / 30 s.
  */
 export const FPS = 30;

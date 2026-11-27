@@ -22,7 +22,7 @@ audio/refs
 src/components/snap-cn/manifesto.tsx
 src/components/snap-cn/lockup-reveal.tsx
 # BuilDozify films: captures of buildozify.com and the generated music bed are
-# rebuilt by `pnpm buldozify:capture` and `pnpm buldozify:music`.
-public/buldozify/type
-public/buldozify/apps
-public/buldozify/music.wav
+# rebuilt by `pnpm buildozify:capture` and `pnpm buildozify:music`.
+public/buildozify/type
+public/buildozify/apps
+public/buildozify/music.wav

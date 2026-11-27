@@ -3,17 +3,17 @@ import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { chromium } from "playwright";
 
-// Captures the live BuilDozify site for the demo films in src/buldozify/:
-//   public/buldozify/type/NN.png   the home composer, one still per typed step
-//   public/buldozify/apps/*.png    starter templates built with BuilDozify,
+// Captures the live BuilDozify site for the demo films in src/buildozify/:
+//   public/buildozify/type/NN.png   the home composer, one still per typed step
+//   public/buildozify/apps/*.png    starter templates built with BuilDozify,
 //                                  desktop (1440x810) and phone (390x844),
 //                                  shot from each template's preview frame
 //
-//   node scripts/buldozify-capture.mjs
-//   BULDOZIFY_URL=http://localhost:3000 node scripts/buldozify-capture.mjs
+//   node scripts/buildozify-capture.mjs
+//   BUILDOZIFY_URL=http://localhost:3000 node scripts/buildozify-capture.mjs
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
-const out = path.join(root, "public/buldozify");
-const base = process.env.BULDOZIFY_URL ?? "https://buildozify.com";
+const out = path.join(root, "public/buildozify");
+const base = process.env.BUILDOZIFY_URL ?? "https://buildozify.com";
 
 export const PROMPT = "Build a booking app for my salon with payments and SMS reminders";
 const STEP = 2; // characters per still

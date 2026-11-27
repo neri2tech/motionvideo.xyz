@@ -1,10 +1,10 @@
-"""Writes public/buldozify/music.wav, the bed for BuldozifyHype.
+"""Writes public/buildozify/music.wav, the bed for BuildozifyHype.
 
 Synthesised from scratch (no samples, no recordings), so it carries no licence.
 120 BPM, so one beat is 15 frames at 30 fps and every cut in
-src/buldozify/timeline.ts can sit on a beat.
+src/buildozify/timeline.ts can sit on a beat.
 
-    python3 -I scripts/buldozify-music.py
+    python3 -I scripts/buildozify-music.py
 """
 
 import os
@@ -16,12 +16,12 @@ SR = 48000
 BPM = 120
 BEAT = 60 / BPM
 LENGTH = 24.0
-# Seconds, matching src/buldozify/timeline.ts.
+# Seconds, matching src/buildozify/timeline.ts.
 DROP = 10.0  # the send click lands here; the beat comes in
 END = 20.0  # the end card: the beat stops, the pad rings out
 
 root = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-out = os.path.join(root, "public", "buldozify", "music.wav")
+out = os.path.join(root, "public", "buildozify", "music.wav")
 
 n = int(SR * LENGTH)
 t = np.arange(n) / SR

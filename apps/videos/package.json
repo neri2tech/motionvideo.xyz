@@ -18,10 +18,10 @@
     "launch:audio:mux": "node ${EARSHOT:-$HOME/.local/share/earshot}/skills/real-sound/scripts/mux.mjs --video out/picture.mp4 --audio out/audio/soundtrack.wav --out out/motionvideo-launch.mp4",
     "launch:build": "pnpm launch:render && pnpm launch:audio:cues && pnpm launch:audio:mix && pnpm launch:audio:mux",
     "og:render": "pnpm fonts && remotion render OgVideo out/og.mp4 --crf=24 --pixel-format=yuv420p --muted --overwrite",
-    "buldozify:capture": "node scripts/buldozify-capture.mjs",
-    "buldozify:music": "python3 -I scripts/buldozify-music.py",
-    "buldozify:studio": "remotion studio src/buldozify/index.ts",
-    "buldozify:render": "remotion render src/buldozify/index.ts BuldozifyHype out/buldozify-hype-16x9.mp4 --crf=18 && remotion render src/buldozify/index.ts BuldozifyHypeVertical out/buldozify-hype-9x16.mp4 --crf=18"
+    "buildozify:capture": "node scripts/buildozify-capture.mjs",
+    "buildozify:music": "python3 -I scripts/buildozify-music.py",
+    "buildozify:studio": "remotion studio src/buildozify/index.ts",
+    "buildozify:render": "remotion render src/buildozify/index.ts BuildozifyHype out/buildozify-hype-16x9.mp4 --crf=18 && remotion render src/buildozify/index.ts BuildozifyHypeVertical out/buildozify-hype-9x16.mp4 --crf=18"
   },
   "dependencies": {
     "@remotion/cli": "4.0.536",

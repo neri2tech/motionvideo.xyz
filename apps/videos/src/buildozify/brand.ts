@@ -12,18 +12,18 @@ export const INK = "#0B0B12";
 export const MUTED = "#5B5E6E";
 export const PAPER = "#FBFBFD";
 
-/** Geist (SIL OFL 1.1), bundled in public/buldozify/fonts so renders never hit the network. */
+/** Geist (SIL OFL 1.1), bundled in public/buildozify/fonts so renders never hit the network. */
 export const FONT = "Geist";
 loadFont({
   family: FONT,
-  url: staticFile("buldozify/fonts/Geist-Variable.woff2"),
+  url: staticFile("buildozify/fonts/Geist-Variable.woff2"),
   weight: "100 900",
   display: "block",
 });
 
-export const asset = (p: string) => staticFile(`buldozify/${p}`);
+export const asset = (p: string) => staticFile(`buildozify/${p}`);
 
-/** The mark split into its four pieces (public/buldozify/brand/*.png). */
+/** The mark split into its four pieces (public/buildozify/brand/*.png). */
 export const MARK = {
   /** Source mark is 1334x1193; pieces are its quadrants, split at (667, 597). */
   width: 1334,
@@ -36,13 +36,13 @@ export const MARK = {
   ],
 } as const;
 
-/** The prompt typed in the composer (must match scripts/buldozify-capture.mjs). */
+/** The prompt typed in the composer (must match scripts/buildozify-capture.mjs). */
 export const PROMPT =
   "Build a booking app for my salon with payments and SMS reminders";
-/** Number of composer stills in public/buldozify/type. */
+/** Number of composer stills in public/buildozify/type. */
 export const TYPE_STILLS = 33;
 
-/** Apps built with BuilDozify, in montage order (public/buldozify/apps). */
+/** Apps built with BuilDozify, in montage order (public/buildozify/apps). */
 export const APPS = [
   { name: "afriwi", label: "Client portal" },
   { name: "nexo-landing", label: "SaaS landing page" },
