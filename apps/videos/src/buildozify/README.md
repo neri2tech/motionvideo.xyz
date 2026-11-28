@@ -32,6 +32,8 @@ without the MotionVideo brand font.
 | `BuildozifyExplainerVertical` | 1080x1920 | 55 s, startup explainer with voiceover |
 | `BuildozifyWalkthrough` | 1920x1080 | 57 s, product demo cut from screen recordings, with voiceover |
 | `BuildozifyWalkthroughVertical` | 1080x1920 | 57 s, product demo cut from screen recordings, with voiceover |
+| `BuildozifyStoryFull` | 1920x1080 | 64 s, the Story film with every feature and real screenshots |
+| `BuildozifyStoryFullVertical` | 1080x1920 | 64 s, the Story film with every feature and real screenshots |
 
 `BuildozifyHype` is a fast kinetic-type cut (problem, prompt, app montage,
 publish, logo). `BuildozifyStory` is a narrated feature film: apps you can
@@ -169,3 +171,12 @@ which retimes each shot into `public/buildozify/walk/SS-HH.mp4`. The look
 is a deep brand-blue stage with orange and peach light, the recording in a
 white browser window that tilts up into place, heavy white captions with
 peach-to-orange key words, and Anton capitals on the opening and end cards.
+
+`BuildozifyStoryFull` is the Story film (same look, same `af_heart` voice,
+lines in `public/buildozify/vo-story3`) extended to every feature, with
+real screenshots cropped from screen recordings of the builder
+(`public/buildozify/shots2`): the prompt, style and design system, live
+preview on mobile and web, booking sites, portfolios, fintech and SaaS
+made with it, security, AI SEO and backlinks, domain and business email,
+publish with GitHub sync and assets, plans and paying with mobile money,
+and the mark. The cut is in `storyfull.ts`.

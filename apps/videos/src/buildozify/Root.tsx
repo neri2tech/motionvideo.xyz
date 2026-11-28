@@ -17,6 +17,8 @@ import { BuildozifyPromo } from "./Promo";
 import { BuildozifyUi } from "./Ui";
 import { BuildozifyExplainer } from "./Explainer";
 import { BuildozifyWalkthrough, WALK_DURATION, WALK_FPS } from "./Walkthrough";
+import { BuildozifyStoryFull } from "./StoryFull";
+import { DURATION as STORYFULL_DURATION, FPS as STORYFULL_FPS } from "./storyfull";
 import { DURATION as EXPLAINER_DURATION, FPS as EXPLAINER_FPS } from "./explainer";
 import { DURATION as UI_DURATION, FPS as UI_FPS } from "./ui";
 import { BuildozifyDemo, BuildozifyDemoVoice } from "./Demo";
@@ -80,5 +82,7 @@ export const BuildozifyRoot = () => (
     <Composition id="BuildozifyExplainerVertical" component={BuildozifyExplainer} durationInFrames={EXPLAINER_DURATION} fps={EXPLAINER_FPS} width={1080} height={1920} />
     <Composition id="BuildozifyWalkthrough" component={BuildozifyWalkthrough} durationInFrames={WALK_DURATION} fps={WALK_FPS} width={1920} height={1080} />
     <Composition id="BuildozifyWalkthroughVertical" component={BuildozifyWalkthrough} durationInFrames={WALK_DURATION} fps={WALK_FPS} width={1080} height={1920} />
+    <Composition id="BuildozifyStoryFull" component={BuildozifyStoryFull} durationInFrames={STORYFULL_DURATION} fps={STORYFULL_FPS} width={1920} height={1080} />
+    <Composition id="BuildozifyStoryFullVertical" component={BuildozifyStoryFull} durationInFrames={STORYFULL_DURATION} fps={STORYFULL_FPS} width={1080} height={1920} />
   </Folder>
 );
