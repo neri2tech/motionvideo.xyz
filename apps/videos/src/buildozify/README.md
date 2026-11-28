@@ -22,6 +22,8 @@ without the MotionVideo brand font.
 | `BuildozifyAfricaVertical` | 1080x1920 | 31 s, editorial print spot for Africa, male voice |
 | `BuildozifyPromo` | 1920x1080 | 63 s, premium bold promo |
 | `BuildozifyPromoVertical` | 1080x1920 | 63 s, premium bold promo |
+| `BuildozifyDemo` | 1920x1080 | 38 s at 60 fps, light SaaS explainer, music only |
+| `BuildozifyDemoVertical` | 1080x1920 | 38 s at 60 fps, light SaaS explainer, music only |
 
 `BuildozifyHype` is a fast kinetic-type cut (problem, prompt, app montage,
 publish, logo). `BuildozifyStory` is a narrated feature film: apps you can
@@ -87,6 +89,15 @@ yourself, your clients, your company; stop waiting, start building. Voice in
 `public/buildozify/vo-promo` (Kokoro `am_michael`); the impact, riser, tick and
 stamp hits come from `scripts/buildozify-promo-sfx.py`; the cut is in
 `promo.ts`.
+
+`BuildozifyDemo` is a 38 s SaaS explainer at 60 fps with no voice: an
+off-white canvas with an orange glow, short lines that type themselves behind
+a soft orange trail, blur dissolves, and the product up close. What if; a
+prompt typed on a laptop; the calls and the code you no longer need; the
+logo; the composer; the app it builds (Kemi's Bakery sales dashboard, drawn
+in code); then a live edit where a card is selected, "Glass card with an
+orange glow" is typed, and it restyles; Publish; the mark. The cut is in
+`demo.ts` (seconds).
 
 ## Build
 
