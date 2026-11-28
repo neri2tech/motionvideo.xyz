@@ -3,6 +3,7 @@
     python3 -I scripts/buildozify-cut-clips.py src/buildozify/walkthrough.json RECORDINGS_DIR OUT_DIR
 
 Every shot in the cut ({rec, from, to, len}) becomes OUT_DIR/SS-HH.mp4
+(shots with a "file" are ready-made clips, such as a capture, and are skipped)
 (scene and shot index): the source seconds `from`..`to`, retimed to last
 exactly `len` seconds at the film's fps, silent, with a keyframe every 10
 frames so Remotion can seek it cheaply.
@@ -15,6 +16,8 @@ os.makedirs(out_dir, exist_ok=True)
 fps = cut["fps"]
 for si, scene in enumerate(cut["scenes"]):
     for hi, shot in enumerate(scene.get("shots", [])):
+        if "file" in shot:
+            continue
         src = os.path.join(rec_dir, cut["recordings"][shot["rec"]])
         rate = (shot["to"] - shot["from"]) / shot["len"]
         out = os.path.join(out_dir, f"{si:02d}-{hi:02d}.mp4")

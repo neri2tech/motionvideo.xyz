@@ -34,6 +34,8 @@ without the MotionVideo brand font.
 | `BuildozifyWalkthroughVertical` | 1080x1920 | 57 s, product demo cut from screen recordings, with voiceover |
 | `BuildozifyStoryFull` | 1920x1080 | 64 s, the Story film with every feature and real screenshots |
 | `BuildozifyStoryFullVertical` | 1080x1920 | 64 s, the Story film with every feature and real screenshots |
+| `BuildozifyTutorial` | 1920x1080 | 2 min, how-to tutorial in 13 steps, with voiceover |
+| `BuildozifyTutorialVertical` | 1080x1920 | 2 min, how-to tutorial in 13 steps, with voiceover |
 
 `BuildozifyHype` is a fast kinetic-type cut (problem, prompt, app montage,
 publish, logo). `BuildozifyStory` is a narrated feature film: apps you can
@@ -180,3 +182,15 @@ preview on mobile and web, booking sites, portfolios, fintech and SaaS
 made with it, security, AI SEO and backlinks, domain and business email,
 publish with GitHub sync and assets, plans and paying with mobile money,
 and the mark. The cut is in `storyfull.ts`.
+
+`BuildozifyTutorial` is a two-minute how-to in 13 steps (sign in, start a
+project, describe it, style, build, preview, ask for changes, design system,
+security, SEO, domain and email, publish and GitHub, credits), plus tips on
+code, data and assets and on projects, templates and docs. It runs on the
+Walkthrough engine (`Tutorial.tsx`) with `tutorial.json` as the cut, the
+Story voice (`af_heart`, `public/buildozify/vo-tutorial`) and a progress bar
+along the top. Its clips are in `public/buildozify/tut`: the sign-in screen
+is filmed live by `node scripts/buildozify-capture-login.mjs`, and the rest
+are cut from the screen recordings with
+
+    python3 -I scripts/buildozify-cut-clips.py src/buildozify/tutorial.json RECORDINGS_DIR public/buildozify/tut

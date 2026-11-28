@@ -1,0 +1,625 @@
+{
+ "fps": 30,
+ "done": 120.6,
+ "music": "music-tutorial.wav",
+ "vo": "vo-tutorial",
+ "clips": "tut",
+ "voAt": [
+  0.3,
+  4.67,
+  9.71,
+  13.71,
+  20.21,
+  27.1,
+  37.6,
+  47.1,
+  54.1,
+  61.6,
+  68.41,
+  74.88,
+  84.38,
+  90.54,
+  98.54,
+  106.12,
+  115.12
+ ],
+ "voSeconds": [
+  3.37,
+  4.14,
+  3.07,
+  4.71,
+  5.99,
+  8.3,
+  6.44,
+  6.06,
+  5.57,
+  5.91,
+  5.57,
+  6.95,
+  5.27,
+  4.95,
+  6.68,
+  5.74,
+  4.18
+ ],
+ "recordings": {
+  "build": "20261128-0856-42.7040931.mp4",
+  "gallery": "20261128-0905-03.6905079.mp4",
+  "settings": "20261128-0913-16.2842014.mp4"
+ },
+ "scenes": [
+  {
+   "kind": "title",
+   "at": 0.0,
+   "len": 4.37,
+   "lines": [
+    "How to build",
+    "with BuilDozify."
+   ]
+  },
+  {
+   "kind": "clips",
+   "at": 4.37,
+   "len": 5.04,
+   "kicker": "Step 1 of 13",
+   "text": "Sign in.",
+   "hi": [
+    "in."
+   ],
+   "shots": [
+    {
+     "from": 0,
+     "to": 5,
+     "len": 5.04,
+     "zoom": [
+      0.75,
+      0.45,
+      1.5
+     ],
+     "px": 0.75,
+     "file": "tut/login.mp4",
+     "rec": "file",
+     "label": "Sign in"
+    }
+   ]
+  },
+  {
+   "kind": "clips",
+   "at": 9.41,
+   "len": 4.0,
+   "kicker": "Step 2 of 13",
+   "text": "Start a new project.",
+   "hi": [
+    "new",
+    "project."
+   ],
+   "shots": [
+    {
+     "from": 0,
+     "to": 4,
+     "len": 4.0,
+     "zoom": [
+      0.42,
+      0.38,
+      1.7
+     ],
+     "px": 0.45,
+     "rec": "build",
+     "label": "Web app or mobile app"
+    }
+   ]
+  },
+  {
+   "kind": "clips",
+   "at": 13.41,
+   "len": 6.5,
+   "kicker": "Step 3 of 13",
+   "text": "Describe your app.",
+   "hi": [
+    "Describe"
+   ],
+   "shots": [
+    {
+     "from": 4,
+     "to": 48,
+     "len": 6.5,
+     "zoom": [
+      0.6,
+      0.42,
+      1.6
+     ],
+     "px": 0.52,
+     "rec": "build"
+    }
+   ]
+  },
+  {
+   "kind": "clips",
+   "at": 19.91,
+   "len": 6.89,
+   "kicker": "Step 4 of 13",
+   "text": "Set the style.",
+   "hi": [
+    "style."
+   ],
+   "shots": [
+    {
+     "from": 52,
+     "to": 70,
+     "len": 6.89,
+     "zoom": [
+      0.47,
+      0.32,
+      1.6
+     ],
+     "px": 0.47,
+     "rec": "build",
+     "label": "Creative direction"
+    }
+   ]
+  },
+  {
+   "kind": "clips",
+   "at": 26.8,
+   "len": 10.5,
+   "kicker": "Step 5 of 13",
+   "text": "Send it. Watch it build.",
+   "hi": [
+    "build."
+   ],
+   "shots": [
+    {
+     "from": 72,
+     "to": 92,
+     "len": 3.5,
+     "zoom": [
+      0.5,
+      0.45,
+      1.1
+     ],
+     "px": 0.55,
+     "rec": "build",
+     "label": "Agents at work"
+    },
+    {
+     "from": 170,
+     "to": 200,
+     "len": 4.0,
+     "zoom": [
+      0.12,
+      0.45,
+      1.9
+     ],
+     "px": 0.15,
+     "rec": "build",
+     "label": "Every step, live"
+    },
+    {
+     "from": 278,
+     "to": 284,
+     "len": 3.0,
+     "zoom": [
+      0.12,
+      0.45,
+      1.9
+     ],
+     "px": 0.15,
+     "rec": "build",
+     "label": "What will change"
+    }
+   ]
+  },
+  {
+   "kind": "clips",
+   "at": 37.3,
+   "len": 9.5,
+   "kicker": "Step 6 of 13",
+   "text": "Preview it live.",
+   "hi": [
+    "live."
+   ],
+   "shots": [
+    {
+     "from": 321,
+     "to": 345,
+     "len": 4.0,
+     "zoom": [
+      0.59,
+      0.5,
+      1.6
+     ],
+     "px": 0.59,
+     "rec": "build",
+     "label": "Mobile preview"
+    },
+    {
+     "from": 306,
+     "to": 313,
+     "len": 2.5,
+     "zoom": [
+      0.45,
+      0.2,
+      1.8
+     ],
+     "px": 0.45,
+     "rec": "build",
+     "label": "Switch device"
+    },
+    {
+     "from": 364.5,
+     "to": 368,
+     "len": 3.0,
+     "zoom": [
+      0.62,
+      0.45,
+      1.15
+     ],
+     "px": 0.5,
+     "rec": "build",
+     "label": "Web preview"
+    }
+   ]
+  },
+  {
+   "kind": "clips",
+   "at": 46.8,
+   "len": 7.0,
+   "kicker": "Step 7 of 13",
+   "text": "Ask for changes.",
+   "hi": [
+    "changes."
+   ],
+   "shots": [
+    {
+     "from": 338,
+     "to": 352,
+     "len": 4.0,
+     "zoom": [
+      0.15,
+      0.85,
+      2.0
+     ],
+     "px": 0.16,
+     "rec": "settings",
+     "label": "Type your change"
+    },
+    {
+     "from": 352,
+     "to": 362,
+     "len": 3.0,
+     "zoom": [
+      0.5,
+      0.5,
+      1.1
+     ],
+     "px": 0.5,
+     "rec": "settings",
+     "label": "Building"
+    }
+   ]
+  },
+  {
+   "kind": "clips",
+   "at": 53.8,
+   "len": 7.5,
+   "kicker": "Tip",
+   "text": "Code, data and assets.",
+   "hi": [
+    "data"
+   ],
+   "shots": [
+    {
+     "from": 20,
+     "to": 24,
+     "len": 2.5,
+     "zoom": [
+      0.6,
+      0.35,
+      1.5
+     ],
+     "px": 0.6,
+     "rec": "settings",
+     "label": "Database"
+    },
+    {
+     "from": 32,
+     "to": 38,
+     "len": 2.5,
+     "zoom": [
+      0.6,
+      0.4,
+      1.2
+     ],
+     "px": 0.6,
+     "rec": "settings",
+     "label": "Code"
+    },
+    {
+     "from": 44,
+     "to": 48,
+     "len": 2.5,
+     "zoom": [
+      0.55,
+      0.4,
+      1.2
+     ],
+     "px": 0.4,
+     "rec": "settings",
+     "label": "Assets"
+    }
+   ]
+  },
+  {
+   "kind": "clips",
+   "at": 61.3,
+   "len": 6.81,
+   "kicker": "Step 8 of 13",
+   "text": "Fine-tune the design.",
+   "hi": [
+    "design."
+   ],
+   "shots": [
+    {
+     "from": 95,
+     "to": 119,
+     "len": 6.81,
+     "zoom": [
+      0.5,
+      0.45,
+      1.3
+     ],
+     "px": 0.5,
+     "rec": "settings",
+     "label": "Design system"
+    }
+   ]
+  },
+  {
+   "kind": "clips",
+   "at": 68.11,
+   "len": 6.47,
+   "kicker": "Step 9 of 13",
+   "text": "Check security.",
+   "hi": [
+    "security."
+   ],
+   "shots": [
+    {
+     "from": 83,
+     "to": 87,
+     "len": 6.47,
+     "zoom": [
+      0.42,
+      0.4,
+      1.5
+     ],
+     "px": 0.4,
+     "rec": "settings",
+     "label": "Security check"
+    }
+   ]
+  },
+  {
+   "kind": "clips",
+   "at": 74.58,
+   "len": 9.5,
+   "kicker": "Step 10 of 13",
+   "text": "Get found on Google.",
+   "hi": [
+    "Google."
+   ],
+   "shots": [
+    {
+     "from": 130,
+     "to": 150,
+     "len": 3.0,
+     "zoom": [
+      0.45,
+      0.38,
+      1.4
+     ],
+     "px": 0.45,
+     "rec": "settings",
+     "label": "SEO & sharing"
+    },
+    {
+     "from": 160,
+     "to": 185,
+     "len": 3.5,
+     "zoom": [
+      0.45,
+      0.38,
+      1.4
+     ],
+     "px": 0.45,
+     "rec": "settings",
+     "label": "AI SEO analyzer"
+    },
+    {
+     "from": 190,
+     "to": 215,
+     "len": 3.0,
+     "zoom": [
+      0.45,
+      0.35,
+      1.4
+     ],
+     "px": 0.45,
+     "rec": "settings",
+     "label": "Backlinks agent"
+    }
+   ]
+  },
+  {
+   "kind": "clips",
+   "at": 84.08,
+   "len": 6.16,
+   "kicker": "Step 11 of 13",
+   "text": "Add your domain and email.",
+   "hi": [
+    "domain",
+    "email."
+   ],
+   "shots": [
+    {
+     "from": 55,
+     "to": 63,
+     "len": 3.08,
+     "zoom": [
+      0.45,
+      0.35,
+      1.4
+     ],
+     "px": 0.45,
+     "rec": "settings",
+     "label": "Your domain"
+    },
+    {
+     "from": 65,
+     "to": 70,
+     "len": 3.08,
+     "zoom": [
+      0.45,
+      0.35,
+      1.4
+     ],
+     "px": 0.45,
+     "rec": "settings",
+     "label": "Business email"
+    }
+   ]
+  },
+  {
+   "kind": "clips",
+   "at": 90.24,
+   "len": 8.0,
+   "kicker": "Step 12 of 13",
+   "text": "Publish it.",
+   "hi": [
+    "Publish"
+   ],
+   "shots": [
+    {
+     "from": 0,
+     "to": 6,
+     "len": 3.5,
+     "zoom": [
+      0.84,
+      0.32,
+      1.7
+     ],
+     "px": 0.82,
+     "rec": "settings",
+     "label": "Published"
+    },
+    {
+     "from": 266,
+     "to": 296,
+     "len": 4.5,
+     "zoom": [
+      0.5,
+      0.45,
+      1.4
+     ],
+     "px": 0.5,
+     "rec": "settings",
+     "label": "GitHub sync"
+    }
+   ]
+  },
+  {
+   "kind": "clips",
+   "at": 98.24,
+   "len": 7.58,
+   "kicker": "Step 13 of 13",
+   "text": "Top up your credits.",
+   "hi": [
+    "credits."
+   ],
+   "shots": [
+    {
+     "from": 95.5,
+     "to": 98,
+     "len": 2.71,
+     "zoom": [
+      0.13,
+      0.42,
+      1.6
+     ],
+     "px": 0.15,
+     "rec": "build",
+     "label": "Credits"
+    },
+    {
+     "from": 98,
+     "to": 112,
+     "len": 4.87,
+     "zoom": [
+      0.5,
+      0.5,
+      1.25
+     ],
+     "px": 0.5,
+     "rec": "build",
+     "label": "Mobile money, M-Pesa, card"
+    }
+   ]
+  },
+  {
+   "kind": "clips",
+   "at": 105.82,
+   "len": 9.0,
+   "kicker": "Tip",
+   "text": "Projects, templates and help.",
+   "hi": [
+    "help."
+   ],
+   "shots": [
+    {
+     "from": 120,
+     "to": 136,
+     "len": 3.0,
+     "zoom": [
+      0.5,
+      0.4,
+      1.1
+     ],
+     "px": 0.4,
+     "rec": "gallery",
+     "label": "Your projects"
+    },
+    {
+     "from": 288,
+     "to": 306,
+     "len": 3.0,
+     "zoom": [
+      0.5,
+      0.5,
+      1.1
+     ],
+     "px": 0.5,
+     "rec": "gallery",
+     "label": "Templates"
+    },
+    {
+     "from": 318,
+     "to": 330,
+     "len": 3.0,
+     "zoom": [
+      0.5,
+      0.4,
+      1.1
+     ],
+     "px": 0.4,
+     "rec": "gallery",
+     "label": "Docs and support"
+    }
+   ]
+  },
+  {
+   "kind": "end",
+   "at": 114.82,
+   "len": 5.78
+  }
+ ]
+}
