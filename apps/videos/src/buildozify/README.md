@@ -28,6 +28,8 @@ without the MotionVideo brand font.
 | `BuildozifyDemoVoiceVertical` | 1080x1920 | 40.5 s at 60 fps, the explainer with voiceover, logo colours |
 | `BuildozifyUi` | 1920x1080 | 38 s at 60 fps, UI animation with voiceover and gradient type |
 | `BuildozifyUiVertical` | 1080x1920 | 38 s at 60 fps, UI animation with voiceover and gradient type |
+| `BuildozifyExplainer` | 1920x1080 | 55 s, startup explainer with voiceover |
+| `BuildozifyExplainerVertical` | 1080x1920 | 55 s, startup explainer with voiceover |
 
 `BuildozifyHype` is a fast kinetic-type cut (problem, prompt, app montage,
 publish, logo). `BuildozifyStory` is a narrated feature film: apps you can
@@ -116,6 +118,16 @@ the logo gradient; and real screenshots in 3D: the live composer, a giant
 Generate button, code and build steps, the security, SEO, backlinks, domain
 and email screens in a carousel, apps orbiting, Publish, the payment sheets,
 and a dark stage with light rays. The cut is in `ui.ts`.
+
+`BuildozifyExplainer` is a 55 s startup explainer with a voiceover
+(`public/buildozify/vo-story2`) on an airy light-blue canvas: Amaka in a
+circle with worries swarming, logo-colour ribbons closing into the mark,
+a prompt typed over flowing lines, AI agent nodes over the real design and
+database screens, the real security, SEO, domain and email screens wired
+into her app, Publish with confetti, the payment sheets, a WOW marquee,
+people orbiting the mark, and an end card with a "Start building free"
+button. Headlines are bold, in the logo gradient. The cut is in
+`explainer.ts`.
 
 ## Build
 
