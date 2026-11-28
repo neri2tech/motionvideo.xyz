@@ -389,7 +389,7 @@ const TYPE_FROM = 11;
 const CPS = 12.5;
 
 /** BuilDozify's composer, rebuilt in its dark theme at 1000x560. */
-const Composer = () => {
+export const Composer = () => {
   const f = useCurrentFrame();
   const n = Math.max(0, Math.min(ASK.length, Math.floor(((f - TYPE_FROM) / 30) * CPS)));
   const press = SEND - C.prompt;
@@ -548,7 +548,7 @@ const MENU = [
  * Kemi's app, 390x844 like a phone. `t` is frames since the build began; each
  * crew step changes it: wireframe, colour, content, a security check, Google.
  */
-const Bakery = ({ t, done = false }: { t: number; done?: boolean }) => {
+export const Bakery = ({ t, done = false }: { t: number; done?: boolean }) => {
   const at = (i: number) => STEP_AT[i] - C.build;
   const plan = done ? 1 : prog(t, at(0) - 4, 16);
   const design = done ? 1 : prog(t, at(1), 18);

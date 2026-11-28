@@ -16,6 +16,8 @@ without the MotionVideo brand font.
 | `BuildozifyEveryoneVertical` | 1080x1920 | 59 s, cartoon story with voices |
 | `BuildozifyCrew` | 1920x1080 | 43 s, robot-crew story with voices |
 | `BuildozifyCrewVertical` | 1080x1920 | 43 s, robot-crew story with voices |
+| `BuildozifyAd` | 1920x1080 | 28 s, marketing spot with voiceover |
+| `BuildozifyAdVertical` | 1080x1920 | 28 s, marketing spot with voiceover |
 
 `BuildozifyHype` is a fast kinetic-type cut (problem, prompt, app montage,
 publish, logo). `BuildozifyStory` is a narrated feature film: apps you can
@@ -54,6 +56,13 @@ MoMo, M-Pesa and card. Ends on "What will you build?" and the logo. Voices are
 in `public/buildozify/vo-crew` (lip sync: `buildozify-mouth.py vo-crew
 crew-mouth`); the robots' chirps, the order ding and the rocket are synthesised
 by `scripts/buildozify-crew-sfx.py`. The cut is in `crew.ts`.
+
+`BuildozifyAd` is a 28 s marketing spot cut to a 120 BPM beat: "Stop waiting
+for developers. Start building." Giant masked type on a black stage with a
+slow brand aurora, colour wipes on the cuts, the composer and apps as floating
+3D cards, a bento grid of features (security, AI SEO, backlinks, domain,
+business email), the payment sheets fanned out, "Idea → Live. Today.", and a
+call to action. Voice in `public/buildozify/vo-ad`; the cut is in `ad.ts`.
 
 ## Build
 
