@@ -1,12 +1,15 @@
 import type { CSSProperties, ReactNode } from "react";
+import { createContext, useContext } from "react";
 import { AbsoluteFill, Html5Audio, Img, interpolate, Sequence, useCurrentFrame } from "remotion";
-import { asset, FONT, INK, MARK, ORANGE } from "./brand";
+import { asset, BLUE, FONT, INK, MARK, ORANGE } from "./brand";
 import { CAST, Character, ORDER } from "./Character";
-import { D, E, FPS, s } from "./demo";
+import { D as D0, DV, E as E0, EV, FPS, s, VO_DEMO } from "./demo";
 import { EASE, useLayout } from "./kit";
 
 /**
- * BuilDozify SaaS demo, 38 s at 60 fps, music only. A light, airy explainer:
+ * BuilDozify SaaS demo, 38 s at 60 fps, music only (BuildozifyDemo), or
+ * 40.5 s with a voiceover in the logo's blue, orange and peach
+ * (BuildozifyDemoVoice). A light, airy explainer:
  * an off-white canvas with an orange glow bleeding in from the edges, short
  * lines of type that write themselves on behind a soft orange trail, blur
  * dissolves between shots, and the product shown up close: the prompt, the
@@ -19,34 +22,82 @@ const SOFT = "#9a9aa3";
 const GREEN = "#16a34a";
 const SELECT = "#3b82f6";
 
-const shots: [number, number, () => ReactNode][] = [
-  [D.whatIf, D.prompt, () => <WhatIf />],
-  [D.prompt, D.before, () => <Prompt />],
-  [D.before, D.meet, () => <Before />],
-  [D.meet, D.learn, () => <Meet />],
-  [D.learn, D.code, () => <Learn />],
-  [D.code, D.logo, () => <Code />],
-  [D.logo, D.band, () => <Logo />],
-  [D.band, D.real, () => <Band />],
-  [D.real, D.change, () => <Real />],
-  [D.change, D.edit, () => <Change />],
-  [D.edit, D.fromIdea, () => <Edit />],
-  [D.fromIdea, D.ready, () => <Line parts={[["From ", INK], ["idea ", INK], ["to ", INK], ["app", ORANGE]]} />],
-  [D.ready, D.publish, () => <Line parts={[["Ready ", INK], ["to ", INK], ["launch", ORANGE]]} />],
-  [D.publish, D.end, () => <Publish />],
-  [D.end, D.done, () => <End />],
-];
+type Cut = { D: Record<keyof typeof D0, number>; E: Record<keyof typeof E0, number>; voice: boolean };
+type Pal = { brand: boolean; accent: string; accent2: string; ifc: string; trail: string; panel: (deg: number) => string; band: string; real: string; revenue: string; nav: string; navBg: string; keyword: string; publish: string };
 
-export const BuildozifyDemo = () => (
-  <AbsoluteFill style={{ background: BG, fontFamily: FONT, color: INK, overflow: "hidden" }}>
-    {shots.map(([a, b, render]) => (
-      <Sequence key={a} from={s(a)} durationInFrames={s(b) - s(a)}>
-        <Shot len={b - a}>{render()}</Shot>
-      </Sequence>
-    ))}
-    <Soundtrack />
-  </AbsoluteFill>
-);
+const PLAIN: Pal = {
+  brand: false,
+  accent: ORANGE,
+  accent2: ORANGE,
+  ifc: "#8a3a10",
+  trail: `linear-gradient(90deg, rgba(252,102,30,0) 0%, rgba(252,102,30,0.55) 70%, ${ORANGE} 92%, #e8420a 100%)`,
+  panel: (deg) => `linear-gradient(${deg}deg, #ff8a4c 0%, ${ORANGE} 45%, #f04a10 100%)`,
+  band: `linear-gradient(180deg, ${ORANGE} 0%, #f2541a 100%)`,
+  real: `linear-gradient(135deg, #ff8a4c 0%, ${ORANGE} 50%, #f04a10 100%)`,
+  revenue: `linear-gradient(135deg, #ff8a4c 0%, ${ORANGE} 50%, #ef4b12 100%)`,
+  nav: ORANGE,
+  navBg: "rgba(252,102,30,0.1)",
+  keyword: "#a1a1aa",
+  publish: `linear-gradient(180deg, #ff7a3a, ${ORANGE} 60%, #ea4f12)`,
+};
+
+/** The logo's own colours: the blue leaf, the orange brackets and leaf, the peach leaf. */
+const LOGO: Pal = {
+  brand: true,
+  accent: BLUE,
+  accent2: ORANGE,
+  ifc: BLUE,
+  trail: `linear-gradient(90deg, rgba(5,31,229,0) 0%, rgba(5,31,229,0.5) 45%, ${ORANGE} 85%, #e8420a 100%)`,
+  panel: (deg) => `linear-gradient(${deg}deg, #3a52ff 0%, ${BLUE} 55%, #0213a0 100%)`,
+  band: `linear-gradient(180deg, ${BLUE} 0%, #0416b8 100%)`,
+  real: `linear-gradient(135deg, ${BLUE} 0%, #4b3fd0 45%, ${ORANGE} 100%)`,
+  revenue: `linear-gradient(135deg, #3a52ff 0%, ${BLUE} 55%, #0414a8 100%)`,
+  nav: BLUE,
+  navBg: "rgba(5,31,229,0.08)",
+  keyword: BLUE,
+  publish: `linear-gradient(180deg, #3a52ff, ${BLUE} 60%, #0416b8)`,
+};
+
+const CutCtx = createContext<{ cut: Cut; pal: Pal }>({ cut: { D: D0, E: E0, voice: false }, pal: PLAIN });
+const useCut = () => useContext(CutCtx);
+
+const Film = ({ cut, pal }: { cut: Cut; pal: Pal }) => {
+  const { D } = cut;
+  const shots: [number, number, () => ReactNode][] = [
+    [D.whatIf, D.prompt, () => <WhatIf />],
+    [D.prompt, D.before, () => <Prompt />],
+    [D.before, D.meet, () => <Before />],
+    [D.meet, D.learn, () => <Meet />],
+    [D.learn, D.code, () => <Learn />],
+    [D.code, D.logo, () => <Code />],
+    [D.logo, D.band, () => <Logo />],
+    [D.band, D.real, () => <Band />],
+    [D.real, D.change, () => <Real />],
+    [D.change, D.edit, () => <Change />],
+    [D.edit, D.fromIdea, () => <Edit />],
+    [D.fromIdea, D.ready, () => <Line parts={[["From ", INK], ["idea ", INK], ["to ", INK], ["app", pal.accent2]]} />],
+    [D.ready, D.publish, () => <Line parts={[["Ready ", INK], ["to ", INK], ["launch", pal.accent]]} />],
+    [D.publish, D.end, () => <Publish />],
+    [D.end, D.done, () => <End />],
+  ];
+  return (
+    <CutCtx.Provider value={{ cut, pal }}>
+      <AbsoluteFill style={{ background: BG, fontFamily: FONT, color: INK, overflow: "hidden" }}>
+        {shots.map(([a, b, render]) => (
+          <Sequence key={a} from={s(a)} durationInFrames={s(b) - s(a)}>
+            <Shot len={b - a}>{render()}</Shot>
+          </Sequence>
+        ))}
+        <Soundtrack />
+      </AbsoluteFill>
+    </CutCtx.Provider>
+  );
+};
+
+/** Music only, orange. */
+export const BuildozifyDemo = () => <Film cut={{ D: D0, E: E0, voice: false }} pal={PLAIN} />;
+/** Voiced, in the logo's blue, orange and peach. */
+export const BuildozifyDemoVoice = () => <Film cut={{ D: DV, E: EV, voice: true }} pal={LOGO} />;
 
 /* ------------------------------------------------------------------ kit */
 
@@ -66,10 +117,14 @@ const Shot = ({ len, children }: { len: number; children: ReactNode }) => {
 /** The off-white canvas with the brand orange glowing in from one side. */
 const Glow = ({ x = 1.05, y = 0.5, r = 0.55, a = 1, children }: { x?: number; y?: number; r?: number; a?: number; children?: ReactNode }) => {
   const { width, height } = useLayout();
+  const { pal } = useCut();
   const R = Math.max(width, height) * r;
   return (
     <AbsoluteFill style={{ background: BG }}>
       <AbsoluteFill style={{ background: `radial-gradient(circle ${R}px at ${x * 100}% ${y * 100}%, rgba(252,82,20,${a}) 0%, rgba(252,102,30,${a * 0.75}) 35%, rgba(252,140,80,${a * 0.25}) 70%, rgba(251,250,248,0) 100%)` }} />
+      {pal.brand && a > 0 ? (
+        <AbsoluteFill style={{ background: `radial-gradient(circle ${R * 0.85}px at ${(1 - x) * 100}% ${(1.1 - y) * 100}%, rgba(5,31,229,${a * 0.85}) 0%, rgba(5,31,229,${a * 0.4}) 40%, rgba(252,186,160,${a * 0.25}) 70%, rgba(251,250,248,0) 100%)` }} />
+      ) : null}
       {children}
     </AbsoluteFill>
   );
@@ -83,6 +138,7 @@ type Part = [string, string];
  */
 const Typed = ({ parts, at = 0.15, cps = 20, size, style, caret = true }: { parts: Part[]; at?: number; cps?: number; size: number; style?: CSSProperties; caret?: boolean }) => {
   const t = useT();
+  const { pal } = useCut();
   const total = parts.reduce((n, [x]) => n + x.length, 0);
   const n = Math.max(0, Math.min(total, Math.floor((t - at) * cps)));
   const done = at + total / cps;
@@ -101,7 +157,7 @@ const Typed = ({ parts, at = 0.15, cps = 20, size, style, caret = true }: { part
         );
       })}
       {trail > 0 && t >= at ? (
-        <span style={{ display: "inline-block", width: "1.5em", height: "0.95em", marginLeft: "0.05em", verticalAlign: "-0.12em", opacity: trail, background: `linear-gradient(90deg, rgba(252,102,30,0) 0%, rgba(252,102,30,0.55) 70%, ${ORANGE} 92%, #e8420a 100%)`, filter: "blur(1.2px)", borderRadius: 2 }} />
+        <span style={{ display: "inline-block", width: "1.5em", height: "0.95em", marginLeft: "0.05em", verticalAlign: "-0.12em", opacity: trail, background: pal.trail, filter: "blur(1.2px)", borderRadius: 2 }} />
       ) : null}
     </div>
   );
@@ -149,6 +205,7 @@ const path = (t: number, keys: [number, number, number][]) => {
 /** A big "What if" that slides through with motion blur. */
 const WhatIf = () => {
   const t = useT();
+  const { pal } = useCut();
   const { width, portrait } = useLayout();
   const x = interpolate(t, [0, 0.45, 1.25, 1.7], [-0.35, 0, 0.02, 0.55], { extrapolateRight: "clamp", easing: EASE });
   const v = Math.abs(interpolate(t, [0, 0.45, 1.25, 1.7], [1, 0, 0, 1], { extrapolateRight: "clamp" }));
@@ -156,7 +213,7 @@ const WhatIf = () => {
     <Glow x={1.1} y={0.55} r={0.6}>
       <AbsoluteFill style={{ alignItems: "center", justifyContent: "center" }}>
         <div style={{ fontSize: portrait ? 220 : 360, fontWeight: 600, letterSpacing: "-0.06em", transform: `translateX(${x * width}px)`, filter: `blur(${v * 14}px)`, whiteSpace: "nowrap" }}>
-          What <span style={{ color: "#8a3a10" }}>if</span>
+          What <span style={{ color: pal.ifc }}>if</span>
         </div>
       </AbsoluteFill>
     </Glow>
@@ -166,6 +223,7 @@ const WhatIf = () => {
 /** A laptop on the BuilDozify composer; an orange panel slides in and the prompt types. */
 const Prompt = () => {
   const t = useT();
+  const { pal } = useCut();
   const { width, height, portrait } = useLayout();
   const lw = portrait ? width * 1.05 : width * 0.62;
   const lh = (lw * 1800) / 2880;
@@ -188,7 +246,7 @@ const Prompt = () => {
           top: portrait ? -panelH + panel * panelH : 0,
           width: panelW,
           height: panelH,
-          background: `linear-gradient(${portrait ? 160 : 120}deg, #ff8a4c 0%, ${ORANGE} 45%, #f04a10 100%)`,
+          background: pal.panel(portrait ? 160 : 120),
           display: "flex",
           alignItems: "center",
           justifyContent: "center",
@@ -311,14 +369,14 @@ export default function Shop() {
   );
 }`;
 
-const tokens = (line: string) => {
+const tokens = (line: string, keyword: string) => {
   const out: Part[] = [];
   const re = /("[^"]*"|\b(?:import|from|export|default|function|const|return)\b|<\/?[A-Za-z]+|\/?>)/g;
   let last = 0;
   for (let m = re.exec(line); m; m = re.exec(line)) {
     if (m.index > last) out.push([line.slice(last, m.index), "#55565f"]);
     const w = m[0];
-    out.push([w, w.startsWith('"') ? ORANGE : w.startsWith("<") || w.endsWith(">") ? GREEN : "#a1a1aa"]);
+    out.push([w, w.startsWith('"') ? ORANGE : w.startsWith("<") || w.endsWith(">") ? GREEN : keyword]);
     last = m.index + w.length;
   }
   if (last < line.length) out.push([line.slice(last), "#55565f"]);
@@ -328,6 +386,7 @@ const tokens = (line: string) => {
 /** The code you would have written, typing itself fast while the camera pulls back. */
 const Code = () => {
   const t = useT();
+  const { pal } = useCut();
   const { width, height, portrait } = useLayout();
   const lines = CODE.split("\n");
   const n = Math.floor(t * 340);
@@ -346,7 +405,7 @@ const Code = () => {
             // biome-ignore lint/suspicious/noArrayIndexKey: fixed
             <div key={i} style={{ display: "flex", whiteSpace: "pre" }}>
               <span style={{ width: fs * 2, color: "#c4c4cc" }}>{i + 1}</span>
-              {tokens(line).map(([w, c], j) => {
+              {tokens(line, pal.keyword).map(([w, c], j) => {
                 const m = Math.max(0, Math.min(w.length, rest));
                 rest -= m;
                 return (
@@ -368,6 +427,7 @@ const Code = () => {
 /** The mark, huge and cropped, settles into the wordmark. */
 const Logo = () => {
   const t = useT();
+  const { pal } = useCut();
   const { width, portrait } = useLayout();
   const big = interpolate(t, [0, 0.7], [portrait ? 5 : 4.2, 1], { extrapolateRight: "clamp", easing: EASE });
   const markH = portrait ? 170 : 150;
@@ -375,7 +435,7 @@ const Logo = () => {
   const word = pr(t, 0.55, 0.5);
   return (
     <AbsoluteFill style={{ background: BG, alignItems: "center", justifyContent: "center" }}>
-      <AbsoluteFill style={{ background: `radial-gradient(circle ${width * 0.5}px at 50% 50%, rgba(252,102,30,${0.25 * (1 - word)}) 0%, rgba(251,250,248,0) 100%)` }} />
+      <AbsoluteFill style={{ background: `radial-gradient(circle ${width * 0.5}px at 50% 50%, ${pal.brand ? `rgba(5,31,229,${0.22 * (1 - word)})` : `rgba(252,102,30,${0.25 * (1 - word)})`} 0%, rgba(251,250,248,0) 100%)` }} />
       <div style={{ display: "flex", alignItems: "center", gap: 28 * word, transform: `scale(${big})` }}>
         <div style={{ position: "relative", width: MARK.width * k, height: markH }}>
           {MARK.pieces.map((p, i) => {
@@ -422,6 +482,7 @@ const ASK = "A bakery shop with online orders and mobile money";
 
 const Band = () => {
   const t = useT();
+  const { pal } = useCut();
   const { width, height, portrait } = useLayout();
   const band = pr(t, 0.1, 0.6);
   const n = Math.max(0, Math.min(ASK.length, Math.floor((t - 0.7) * 34)));
@@ -429,7 +490,7 @@ const Band = () => {
   const markH = portrait ? 80 : 66;
   return (
     <AbsoluteFill style={{ background: BG }}>
-      <div style={{ position: "absolute", left: 0, right: 0, top: height * (portrait ? 0.5 : 0.46) + (1 - band) * height * 0.5, bottom: 0, background: `linear-gradient(180deg, ${ORANGE} 0%, #f2541a 100%)` }} />
+      <div style={{ position: "absolute", left: 0, right: 0, top: height * (portrait ? 0.5 : 0.46) + (1 - band) * height * 0.5, bottom: 0, background: pal.band }} />
       <div style={{ position: "absolute", top: portrait ? height * 0.33 : height * 0.22, width, display: "flex", justifyContent: "center", alignItems: "center", gap: 20 }}>
         <Img src={asset("brand/mark.png")} style={{ height: markH }} />
         <div style={{ fontSize: portrait ? 96 : 84, fontWeight: 700, letterSpacing: "-0.055em" }}>
@@ -452,6 +513,7 @@ const CARD = { x: 930, y: 150, w: 470, h: 330 };
 
 /** Kemi's Bakery admin, the app BuilDozify built, at 1440x900. `glass` 0..1 is the edit. */
 const Dash = ({ glass = 0, selected = 0 }: { glass?: number; selected?: number }) => {
+  const { pal } = useCut();
   const nav = ["Dashboard", "Orders", "Products", "Customers", "Payments", "Settings"];
   const rows: [string, string, string][] = [
     ["Bread & pastries", "42 orders", "+ NGN 63,000"],
@@ -467,12 +529,12 @@ const Dash = ({ glass = 0, selected = 0 }: { glass?: number; selected?: number }
       <div style={{ position: "absolute", inset: 0, background: `radial-gradient(circle 700px at 85% 25%, rgba(252,102,30,${0.7 * glass}) 0%, rgba(255,170,110,${0.4 * glass}) 45%, rgba(247,245,242,0) 100%)` }} />
       <div style={{ position: "absolute", left: 0, top: 0, bottom: 0, width: 230, background: "#fff", borderRight: "1px solid #eeebe6", padding: "30px 20px", boxSizing: "border-box" }}>
         <div style={{ display: "flex", alignItems: "center", gap: 10, fontSize: 19, fontWeight: 700, letterSpacing: "-0.02em" }}>
-          <div style={{ width: 30, height: 30, borderRadius: 9, background: `linear-gradient(135deg, #ff8a4c, ${ORANGE})` }} />
+          <div style={{ width: 30, height: 30, borderRadius: 9, background: pal.brand ? `linear-gradient(135deg, ${BLUE}, ${ORANGE})` : `linear-gradient(135deg, #ff8a4c, ${ORANGE})` }} />
           Kemi's Bakery
         </div>
         <div style={{ marginTop: 36 }}>
           {nav.map((x, i) => (
-            <div key={x} style={{ padding: "11px 14px", borderRadius: 10, fontSize: 16, fontWeight: i ? 500 : 650, color: i ? "#6b6b74" : ORANGE, background: i ? "transparent" : "rgba(252,102,30,0.1)", marginBottom: 4 }}>
+            <div key={x} style={{ padding: "11px 14px", borderRadius: 10, fontSize: 16, fontWeight: i ? 500 : 650, color: i ? "#6b6b74" : pal.nav, background: i ? "transparent" : pal.navBg, marginBottom: 4 }}>
               {x}
             </div>
           ))}
@@ -502,7 +564,7 @@ const Dash = ({ glass = 0, selected = 0 }: { glass?: number; selected?: number }
             <div style={{ padding: "13px 18px", borderRadius: 12, background: INK, color: "#fff", fontSize: 15, fontWeight: 700 }}>Record</div>
           </div>
         </>,
-        { background: `linear-gradient(135deg, #ff8a4c 0%, ${ORANGE} 50%, #ef4b12 100%)`, color: "#fff", border: "none", boxShadow: "0 20px 40px rgba(252,102,30,0.3)" },
+        { background: pal.revenue, color: "#fff", border: "none", boxShadow: pal.brand ? "0 20px 40px rgba(5,31,229,0.3)" : "0 20px 40px rgba(252,102,30,0.3)" },
       )}
       {card(
         CARD.x,
@@ -565,12 +627,13 @@ const Dash = ({ glass = 0, selected = 0 }: { glass?: number; selected?: number }
 /** "And it turns into a real application": text left, the app sliding in on orange. */
 const Real = () => {
   const t = useT();
+  const { pal } = useCut();
   const { width, height, portrait } = useLayout();
   const slide = pr(t, 0.05, 0.8);
   const k = portrait ? (width * 1.15) / DW : (width * 0.68) / DW;
   return (
     <AbsoluteFill style={{ background: BG }}>
-      <div style={{ position: "absolute", left: portrait ? 0 : width * 0.3, top: portrait ? height * 0.36 : 0, right: 0, bottom: 0, background: `linear-gradient(135deg, #ff8a4c 0%, ${ORANGE} 50%, #f04a10 100%)`, transform: portrait ? `translateY(${(1 - slide) * height * 0.6}px)` : `translateX(${(1 - slide) * width * 0.7}px)` }} />
+      <div style={{ position: "absolute", left: portrait ? 0 : width * 0.3, top: portrait ? height * 0.36 : 0, right: 0, bottom: 0, background: pal.real, transform: portrait ? `translateY(${(1 - slide) * height * 0.6}px)` : `translateX(${(1 - slide) * width * 0.7}px)` }} />
       <div
         style={{
           position: "absolute",
@@ -590,7 +653,7 @@ const Real = () => {
         <Dash />
       </div>
       <div style={{ position: "absolute", left: portrait ? width * 0.08 : width * 0.04, top: portrait ? height * 0.12 : height * 0.4, width: portrait ? width * 0.84 : width * 0.26 }}>
-        <Typed parts={[["And it turns\ninto a ", INK], ["real\napplication", ORANGE]]} at={0.4} cps={22} size={portrait ? 84 : 56} style={{ fontWeight: 650 }} />
+        <Typed parts={[["And it turns\ninto a ", INK], ["real\napplication", pal.accent]]} at={0.4} cps={22} size={portrait ? 84 : 56} style={{ fontWeight: 650 }} />
       </div>
     </AbsoluteFill>
   );
@@ -598,10 +661,11 @@ const Real = () => {
 
 const Change = () => {
   const { portrait } = useLayout();
+  const { pal } = useCut();
   return (
     <Glow a={0}>
       <AbsoluteFill style={{ alignItems: "center", justifyContent: "center" }}>
-        <Typed parts={[["Need a ", INK], ["change?", "#f7a274"]]} size={portrait ? 92 : 80} cps={18} />
+        <Typed parts={[["Need a ", INK], ["change?", pal.brand ? ORANGE : "#f7a274"]]} size={portrait ? 92 : 80} cps={18} />
       </AbsoluteFill>
     </Glow>
   );
@@ -612,6 +676,8 @@ const EDIT_TEXT = "Glass card with an orange glow";
 /** The live edit: zoom to a card, select it, ask for a change, watch it restyle. */
 const Edit = () => {
   const t = useT();
+  const { pal, cut } = useCut();
+  const { E } = cut;
   const { width, height, portrait } = useLayout();
   const fit = portrait ? (width * 0.92) / DW : (width * 0.72) / DW;
   const close = portrait ? (width * 0.95) / (CARD.w + 140) : (height * 0.8) / (CARD.h + 160);
@@ -628,7 +694,7 @@ const Edit = () => {
   const tilt = (1 - pr(t, 0, 1.2)) * 8;
   const selected = pr(t, E.click, 0.15) * (1 - pr(t, E.morph + 1.2, 0.3));
   const pill = pr(t, E.pill, 0.25) * (1 - pr(t, E.send + 0.15, 0.25));
-  const n = Math.max(0, Math.min(EDIT_TEXT.length, Math.floor((t - E.type) * 14)));
+  const n = Math.max(0, Math.min(EDIT_TEXT.length, Math.floor(((t - E.type) * EDIT_TEXT.length) / (E.send - E.type - 0.25))));
   const glass = pr(t, E.morph, 1.0);
   const shimmer = interpolate(t, [E.morph - 0.1, E.morph + 0.7], [-0.4, 1.4], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
   // Pointer keys in dashboard pixels.
@@ -649,7 +715,7 @@ const Edit = () => {
   return (
     <AbsoluteFill>
       <Glow x={0.95} y={0.15} r={0.95} a={0.95} />
-      <AbsoluteFill style={{ background: `radial-gradient(circle ${width}px at 0% 110%, rgba(252,102,30,0.75) 0%, rgba(251,250,248,0) 70%)` }} />
+      <AbsoluteFill style={{ background: `radial-gradient(circle ${width}px at 0% 110%, ${pal.brand ? "rgba(5,31,229,0.8)" : "rgba(252,102,30,0.75)"} 0%, rgba(251,250,248,0) 70%)` }} />
       <div style={{ position: "absolute", left: 0, top: 0, width: DW, height: DH, transformOrigin: "0 0", transform: `translate(${width / 2 - fx * sc}px, ${height / 2 - fy * sc}px) scale(${sc}) perspective(3000px) rotateX(${tilt}deg)` }}>
         <div style={{ width: DW, height: DH, borderRadius: 26, overflow: "hidden", boxShadow: `0 ${50 / sc}px ${100 / sc}px rgba(120,40,0,0.3)`, opacity: 0.92 + z * 0.08 }}>
           <Dash glass={glass} selected={selected} />
@@ -694,6 +760,7 @@ const Edit = () => {
 /** The Publish button, pressed. */
 const Publish = () => {
   const t = useT();
+  const { pal } = useCut();
   const { width, height, portrait } = useLayout();
   const pop = interpolate(t, [0.05, 0.3, 0.45], [0.6, 1.06, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
   const click = 0.95;
@@ -707,7 +774,7 @@ const Publish = () => {
   return (
     <AbsoluteFill style={{ background: BG, alignItems: "center", justifyContent: "center" }}>
       <div style={{ position: "absolute", width: 300, height: 300, borderRadius: 999, border: `3px solid ${ORANGE}`, opacity: t > click ? 1 - ring : 0, transform: `scale(${0.4 + ring * 1.2})` }} />
-      <div style={{ padding: portrait ? "24px 60px" : "20px 52px", borderRadius: 16, background: `linear-gradient(180deg, #ff7a3a, ${ORANGE} 60%, #ea4f12)`, color: "#fff", fontSize: fs, fontWeight: 700, letterSpacing: "-0.02em", boxShadow: down ? "0 4px 10px rgba(252,102,30,0.35)" : "0 18px 40px rgba(252,102,30,0.45), inset 0 1px 0 rgba(255,255,255,0.4)", transform: `scale(${pop * (down ? 0.94 : 1)})`, opacity: pr(t, 0.02, 0.15) }}>
+      <div style={{ padding: portrait ? "24px 60px" : "20px 52px", borderRadius: 16, background: pal.publish, color: "#fff", fontSize: fs, fontWeight: 700, letterSpacing: "-0.02em", boxShadow: down ? "0 4px 10px rgba(0,0,0,0.2)" : `0 18px 40px ${pal.brand ? "rgba(5,31,229,0.4)" : "rgba(252,102,30,0.45)"}, inset 0 1px 0 rgba(255,255,255,0.4)`, transform: `scale(${pop * (down ? 0.94 : 1)})`, opacity: pr(t, 0.02, 0.15) }}>
         {t > click + 0.15 ? "Published ✓" : "Publish"}
       </div>
       <Pointer x={px} y={py} size={portrait ? 60 : 52} press={down ? 1 : 0} />
@@ -718,6 +785,7 @@ const Publish = () => {
 /** The mark assembles, the name and the address. */
 const End = () => {
   const t = useT();
+  const { pal } = useCut();
   const { portrait } = useLayout();
   const markH = portrait ? 220 : 180;
   const k = markH / MARK.height;
@@ -735,7 +803,7 @@ const End = () => {
           BuilDozify<span style={{ color: ORANGE }}>.</span>
         </div>
         <div style={{ marginTop: 10, fontSize: portrait ? 42 : 34, color: SOFT, letterSpacing: "-0.01em", opacity: pr(t, 1.3, 0.5) }}>
-          From idea to app. <span style={{ color: INK, fontWeight: 600 }}>buildozify.com</span>
+          From idea to app. <span style={{ color: pal.brand ? BLUE : INK, fontWeight: 600 }}>buildozify.com</span>
         </div>
       </AbsoluteFill>
     </Glow>
@@ -754,11 +822,21 @@ const Sfx = ({ at, src, volume = 0.4 }: { at: number; src: string; volume?: numb
 const keys = (from: number, to: number, step = 0.09) => Array.from({ length: Math.floor((to - from) / step) }, (_, i) => from + i * step);
 
 const Soundtrack = () => {
-  const taps = [...keys(D.prompt + 1.5, D.prompt + 2.35), ...keys(D.band + 0.7, D.band + 2.1), ...keys(D.edit + E.type, D.edit + E.type + 2.1, 0.1)];
+  const { D, E, voice } = useCut().cut;
+  const speaking = (f: number) => VO_DEMO.some((v, i) => f >= s(v.at) - 6 && f <= s(v.at) + s([3.08, 4.66, 1.95, 4.02, 2.91, 1.25, 4.46, 3.3, 4.71][i]) + 6);
+  const music = (f: number) => (voice ? (speaking(f) ? 0.2 : 0.42) : 0.5);
+  const taps = [...keys(D.prompt + 1.5, D.prompt + 2.35), ...keys(D.band + 0.7, D.band + 2.1), ...keys(D.edit + E.type, D.edit + E.send - 0.3, 0.1)];
   const cuts = [D.prompt, D.meet, D.code, D.logo, D.real, D.edit, D.end];
   return (
     <>
-      <Html5Audio src={asset("music-demo.wav")} volume={0.5} />
+      <Html5Audio src={asset(voice ? "music-demo-voice.wav" : "music-demo.wav")} volume={music} />
+      {voice
+        ? VO_DEMO.map((v) => (
+            <Sequence key={v.file} from={s(v.at)} layout="none">
+              <Html5Audio src={asset(`vo-demo/${v.file}`)} volume={1} />
+            </Sequence>
+          ))
+        : null}
       {taps.map((at, i) => (
         <Sfx key={`k${at}`} at={at} src={`keypress_0${(i % 3) + 1}.wav`} volume={0.12} />
       ))}

@@ -24,6 +24,8 @@ without the MotionVideo brand font.
 | `BuildozifyPromoVertical` | 1080x1920 | 63 s, premium bold promo |
 | `BuildozifyDemo` | 1920x1080 | 38 s at 60 fps, light SaaS explainer, music only |
 | `BuildozifyDemoVertical` | 1080x1920 | 38 s at 60 fps, light SaaS explainer, music only |
+| `BuildozifyDemoVoice` | 1920x1080 | 40.5 s at 60 fps, the explainer with voiceover, logo colours |
+| `BuildozifyDemoVoiceVertical` | 1080x1920 | 40.5 s at 60 fps, the explainer with voiceover, logo colours |
 
 `BuildozifyHype` is a fast kinetic-type cut (problem, prompt, app montage,
 publish, logo). `BuildozifyStory` is a narrated feature film: apps you can
@@ -98,6 +100,12 @@ logo; the composer; the app it builds (Kemi's Bakery sales dashboard, drawn
 in code); then a live edit where a card is selected, "Glass card with an
 orange glow" is typed, and it restyles; Publish; the mark. The cut is in
 `demo.ts` (seconds).
+
+`BuildozifyDemoVoice` is the same film with a voiceover (Kokoro `am_michael`,
+`public/buildozify/vo-demo`) and the logo's palette: blue panels and accents,
+orange highlights, peach in the glows. Its shots are stretched to the lines
+(`DV`, `EV` and `VO_DEMO` in `demo.ts`); line 5 is split into `05a.wav` and
+`05b.wav` so "Click any part of your app" lands on the click.
 
 ## Build
 
