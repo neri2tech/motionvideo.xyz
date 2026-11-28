@@ -30,6 +30,8 @@ without the MotionVideo brand font.
 | `BuildozifyUiVertical` | 1080x1920 | 38 s at 60 fps, UI animation with voiceover and gradient type |
 | `BuildozifyExplainer` | 1920x1080 | 55 s, startup explainer with voiceover |
 | `BuildozifyExplainerVertical` | 1080x1920 | 55 s, startup explainer with voiceover |
+| `BuildozifyWalkthrough` | 1920x1080 | 57 s, product demo cut from screen recordings, with voiceover |
+| `BuildozifyWalkthroughVertical` | 1080x1920 | 57 s, product demo cut from screen recordings, with voiceover |
 
 `BuildozifyHype` is a fast kinetic-type cut (problem, prompt, app montage,
 publish, logo). `BuildozifyStory` is a narrated feature film: apps you can
@@ -151,3 +153,19 @@ Set `BUILDOZIFY_URL` to capture a local copy instead of buildozify.com.
 
 The cut lives in `timeline.ts` (30 fps, 120 BPM, a beat is 15 frames); change a
 scene's start there and the music script's `DROP`/`END` with it.
+
+`BuildozifyWalkthrough` is a 57 s product demo cut from real screen
+recordings of the builder, with a voiceover (`public/buildozify/vo-walk`).
+The whole cut is data in `walkthrough.json`: each scene has a kicker, a
+bold caption (with the words to warm up in `hi`) and its shots, and each
+shot names a recording, the source seconds `from`..`to`, the length on
+screen `len`, a camera push for 16:9 (`zoom: [x, y, scale]`, as fractions
+of the frame) and a pan for 9:16 (`px`), plus an optional label. To recut
+it from new recordings, edit the JSON and run
+
+    python3 -I scripts/buildozify-cut-clips.py src/buildozify/walkthrough.json RECORDINGS_DIR public/buildozify/walk
+
+which retimes each shot into `public/buildozify/walk/SS-HH.mp4`. The look
+is a deep brand-blue stage with orange and peach light, the recording in a
+white browser window that tilts up into place, heavy white captions with
+peach-to-orange key words, and Anton capitals on the opening and end cards.

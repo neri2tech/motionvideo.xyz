@@ -1,0 +1,49 @@
+{
+  "fps": 30,
+  "done": 57.5,
+  "music": "music-walkthrough.wav",
+  "vo": "vo-walk",
+  "voAt": [0.3, 4.3, 9.8, 14.3, 19.3, 28.8, 36.8, 43.8, 48.3, 52.4],
+  "recordings": {
+    "build": "20261128-0856-42.7040931.mp4",
+    "gallery": "20261128-0905-03.6905079.mp4",
+    "settings": "20261128-0913-16.2842014.mp4"
+  },
+  "scenes": [
+    { "kind": "title", "at": 0, "len": 4.0, "lines": ["Your idea.", "Built by AI."] },
+    { "kind": "clips", "at": 4.0, "len": 5.6, "kicker": "Step 1", "text": "Describe your app.", "hi": ["Describe"],
+      "shots": [{ "rec": "build", "from": 4, "to": 48, "len": 5.6, "zoom": [0.6, 0.42, 1.45], "px": 0.52 }] },
+    { "kind": "clips", "at": 9.6, "len": 4.4, "kicker": "Step 2", "text": "Pick your style.", "hi": ["style."],
+      "shots": [{ "rec": "build", "from": 52, "to": 70, "len": 4.4, "zoom": [0.47, 0.32, 1.5], "px": 0.47 }] },
+    { "kind": "clips", "at": 14.0, "len": 5.0, "kicker": "Step 3", "text": "AI agents build it.", "hi": ["AI", "agents"],
+      "shots": [{ "rec": "build", "from": 170, "to": 200, "len": 5.0, "zoom": [0.45, 0.45, 1.2], "px": 0.55 }] },
+    { "kind": "clips", "at": 19.0, "len": 9.5, "kicker": "Live preview", "text": "A real app, in minutes.", "hi": ["real", "app,"],
+      "shots": [
+        { "rec": "build", "from": 321, "to": 345, "len": 4.0, "zoom": [0.59, 0.5, 1.5], "px": 0.59, "label": "Mobile" },
+        { "rec": "build", "from": 351, "to": 359, "len": 3.0, "zoom": [0.6, 0.5, 1.15], "px": 0.6, "label": "Every screen" },
+        { "rec": "build", "from": 365, "to": 367.5, "len": 2.5, "zoom": [0.62, 0.45, 1.15], "px": 0.5, "label": "Web" }
+      ] },
+    { "kind": "clips", "at": 28.5, "len": 8.0, "kicker": "Made with BuilDozify", "text": "Build anything.", "hi": ["anything."],
+      "shots": [
+        { "rec": "gallery", "from": 12, "to": 18, "len": 2.0, "zoom": [0.5, 0.5, 1.05], "px": 0.25, "label": "Booking site" },
+        { "rec": "gallery", "from": 62, "to": 64.5, "len": 2.0, "zoom": [0.5, 0.5, 1.05], "px": 0.33, "label": "Portfolio" },
+        { "rec": "gallery", "from": 184, "to": 187, "len": 2.0, "zoom": [0.5, 0.4, 1.05], "px": 0.3, "label": "Fintech" },
+        { "rec": "gallery", "from": 264, "to": 268, "len": 2.0, "zoom": [0.5, 0.5, 1.05], "px": 0.3, "label": "SaaS" }
+      ] },
+    { "kind": "clips", "at": 36.5, "len": 7.0, "kicker": "All built in", "text": "Security. SEO. Domains. Email.", "hi": ["SEO.", "Email."],
+      "shots": [
+        { "rec": "settings", "from": 83, "to": 86.5, "len": 1.75, "zoom": [0.42, 0.4, 1.5], "px": 0.4, "label": "Security 100/100" },
+        { "rec": "settings", "from": 160, "to": 172, "len": 1.75, "zoom": [0.45, 0.38, 1.4], "px": 0.45, "label": "AI SEO" },
+        { "rec": "settings", "from": 55, "to": 63, "len": 1.75, "zoom": [0.45, 0.35, 1.4], "px": 0.45, "label": "Your domain" },
+        { "rec": "settings", "from": 65, "to": 69, "len": 1.75, "zoom": [0.45, 0.35, 1.4], "px": 0.45, "label": "Business email" }
+      ] },
+    { "kind": "clips", "at": 43.5, "len": 4.5, "kicker": "Ship it", "text": "Publish in one click.", "hi": ["one", "click."],
+      "shots": [
+        { "rec": "settings", "from": 0, "to": 5, "len": 2.25, "zoom": [0.84, 0.32, 1.7], "px": 0.82, "label": "Published" },
+        { "rec": "settings", "from": 266, "to": 290, "len": 2.25, "zoom": [0.5, 0.45, 1.4], "px": 0.5, "label": "GitHub sync" }
+      ] },
+    { "kind": "clips", "at": 48.0, "len": 4.0, "kicker": "Mobile money · M-Pesa · Card", "text": "Pay your way.", "hi": ["your", "way."],
+      "shots": [{ "rec": "build", "from": 98, "to": 112, "len": 4.0, "zoom": [0.5, 0.5, 1.25], "px": 0.5 }] },
+    { "kind": "end", "at": 52.0, "len": 5.5 }
+  ]
+}
