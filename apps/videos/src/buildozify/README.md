@@ -20,6 +20,8 @@ without the MotionVideo brand font.
 | `BuildozifyAdVertical` | 1080x1920 | 28 s, marketing spot with voiceover |
 | `BuildozifyAfrica` | 1920x1080 | 31 s, editorial print spot for Africa, male voice |
 | `BuildozifyAfricaVertical` | 1080x1920 | 31 s, editorial print spot for Africa, male voice |
+| `BuildozifyPromo` | 1920x1080 | 63 s, premium bold promo |
+| `BuildozifyPromoVertical` | 1080x1920 | 63 s, premium bold promo |
 
 `BuildozifyHype` is a fast kinetic-type cut (problem, prompt, app montage,
 publish, logo). `BuildozifyStory` is a narrated feature film: apps you can
@@ -74,6 +76,17 @@ Nairobi, Accra and Johannesburg light up in a wall of city names, then
 domain), local currencies and mobile money, M-Pesa and card, and the end card.
 The voice in `public/buildozify/vo-africa` is a placeholder (Kokoro `am_onyx`);
 drop in other takes as `00.wav` to `05.wav` and move the beats in `africa.ts`.
+
+`BuildozifyPromo` is a 63 s premium promo. Black, white and the brand orange
+and blue as full-frame fields, giant condensed capitals (Anton, OFL, in
+`public/buildozify/fonts`) slamming onto a 120 BPM grid, a print-style HUD
+that inverts over the picture, film grain, slat wipes and shaken hard cuts.
+Every idea waits; not anymore; describe it; build anything; secure and found
+on Google; your domain, email, live; get paid the way Africa pays; for
+yourself, your clients, your company; stop waiting, start building. Voice in
+`public/buildozify/vo-promo` (Kokoro `am_michael`); the impact, riser, tick and
+stamp hits come from `scripts/buildozify-promo-sfx.py`; the cut is in
+`promo.ts`.
 
 ## Build
 
