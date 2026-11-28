@@ -36,6 +36,8 @@ without the MotionVideo brand font.
 | `BuildozifyStoryFullVertical` | 1080x1920 | 64 s, the Story film with every feature and real screenshots |
 | `BuildozifyTutorial` | 1920x1080 | 2 min, how-to tutorial in 13 steps, with voiceover |
 | `BuildozifyTutorialVertical` | 1080x1920 | 2 min, how-to tutorial in 13 steps, with voiceover |
+| `BuildozifyDocs01` … `BuildozifyDocs14` | 1920x1080 | 27 to 36 s each, one lesson per section of buildozify.com/docs |
+| `BuildozifyDocs01Vertical` … `BuildozifyDocs14Vertical` | 1080x1920 | the same 14 lessons, vertical |
 
 `BuildozifyHype` is a fast kinetic-type cut (problem, prompt, app montage,
 publish, logo). `BuildozifyStory` is a narrated feature film: apps you can
@@ -134,6 +136,19 @@ into her app, Publish with confetti, the payment sheets, a WOW marquee,
 people orbiting the mark, and an end card with a "Start building free"
 button. Headlines are bold, in the logo gradient. The cut is in
 `explainer.ts`.
+
+`BuildozifyDocs01` to `BuildozifyDocs14` are short lessons, one per section
+of buildozify.com/docs (get started, what you can build, languages, import,
+build and preview, data, GitHub, publish, AI models, credits, the practice
+course, troubleshooting, pricing and support). Each opens on a title card,
+then plays the real screen recordings (cut by `scripts/buildozify-cut-docs.py`
+into `public/buildozify/docs`) and the docs page itself scrolling through
+that section (filmed by `scripts/buildozify-capture-docs.mjs` into
+`public/buildozify/tut/doc-NN.mp4`), with the Story voice
+(`public/buildozify/vo-docs`) and an end card pointing to buildozify.com/docs.
+Every lesson is data in `docs.json`; `Docs.tsx` plays any one of them.
+`pnpm buildozify:docs:music` writes the beds and `pnpm buildozify:docs:render`
+writes all 28 files.
 
 ## Build
 

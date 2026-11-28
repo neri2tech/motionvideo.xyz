@@ -19,6 +19,7 @@ import { BuildozifyExplainer } from "./Explainer";
 import { BuildozifyWalkthrough, WALK_DURATION, WALK_FPS } from "./Walkthrough";
 import { BuildozifyStoryFull } from "./StoryFull";
 import { BuildozifyTutorial, TUT_DURATION, TUT_FPS } from "./Tutorial";
+import { BuildozifyDocs, DOCS, DOCS_FPS, docsDuration } from "./Docs";
 import { DURATION as STORYFULL_DURATION, FPS as STORYFULL_FPS } from "./storyfull";
 import { DURATION as EXPLAINER_DURATION, FPS as EXPLAINER_FPS } from "./explainer";
 import { DURATION as UI_DURATION, FPS as UI_FPS } from "./ui";
@@ -87,5 +88,12 @@ export const BuildozifyRoot = () => (
     <Composition id="BuildozifyStoryFullVertical" component={BuildozifyStoryFull} durationInFrames={STORYFULL_DURATION} fps={STORYFULL_FPS} width={1080} height={1920} />
     <Composition id="BuildozifyTutorial" component={BuildozifyTutorial} durationInFrames={TUT_DURATION} fps={TUT_FPS} width={1920} height={1080} />
     <Composition id="BuildozifyTutorialVertical" component={BuildozifyTutorial} durationInFrames={TUT_DURATION} fps={TUT_FPS} width={1080} height={1920} />
+    {DOCS.map((d) => {
+      const id = `BuildozifyDocs${String(d.n).padStart(2, "0")}`;
+      return [
+        <Composition key={id} id={id} component={BuildozifyDocs} defaultProps={{ lesson: d.n }} durationInFrames={docsDuration(d.n)} fps={DOCS_FPS} width={1920} height={1080} />,
+        <Composition key={`${id}V`} id={`${id}Vertical`} component={BuildozifyDocs} defaultProps={{ lesson: d.n }} durationInFrames={docsDuration(d.n)} fps={DOCS_FPS} width={1080} height={1920} />,
+      ];
+    })}
   </Folder>
 );

@@ -1,0 +1,327 @@
+[
+ {
+  "who": "01-00",
+  "voice": "af_heart",
+  "text": "Build-Dozify docs, lesson one. Get started."
+ },
+ {
+  "who": "01-01",
+  "voice": "af_heart",
+  "text": "Sign in, so your prompts and projects are saved to your workspace."
+ },
+ {
+  "who": "01-02",
+  "voice": "af_heart",
+  "text": "Open the home composer, and choose Web app, or Mobile app."
+ },
+ {
+  "who": "01-03",
+  "voice": "af_heart",
+  "text": "Describe who will use the app, what they should do, and what it needs to save. Start with the smallest complete workflow."
+ },
+ {
+  "who": "01-04",
+  "voice": "af_heart",
+  "text": "You can also start from a starter template, import code you already have, or reopen your work from My projects."
+ },
+ {
+  "who": "02-00",
+  "voice": "af_heart",
+  "text": "Build-Dozify docs, lesson two. What you can build."
+ },
+ {
+  "who": "02-01",
+  "voice": "af_heart",
+  "text": "Build websites for a business, a portfolio, a menu, or an event."
+ },
+ {
+  "who": "02-02",
+  "voice": "af_heart",
+  "text": "Make dashboards and internal tools, with tables, filters, charts, and forms."
+ },
+ {
+  "who": "02-03",
+  "voice": "af_heart",
+  "text": "Booking apps and portals with sign-in and roles, and storefronts with products, carts, and checkout."
+ },
+ {
+  "who": "02-04",
+  "voice": "af_heart",
+  "text": "And mobile apps, like trackers, wallets, and field forms. Test device features on a real phone."
+ },
+ {
+  "who": "03-00",
+  "voice": "af_heart",
+  "text": "Build-Dozify docs, lesson three. Languages and preview support."
+ },
+ {
+  "who": "03-01",
+  "voice": "af_heart",
+  "text": "For a new web app, start with React and TypeScript. For mobile, choose Expo and React Native."
+ },
+ {
+  "who": "03-02",
+  "voice": "af_heart",
+  "text": "The preview runs browser-ready code. Expo apps get a web preview, so test native features on a device."
+ },
+ {
+  "who": "03-03",
+  "voice": "af_heart",
+  "text": "Python, PHP, Go, and more can be imported and edited. They need their own runtime to run."
+ },
+ {
+  "who": "04-00",
+  "voice": "af_heart",
+  "text": "Build-Dozify docs, lesson four. Import from GitHub, zip, or folder."
+ },
+ {
+  "who": "04-01",
+  "voice": "af_heart",
+  "text": "In the composer, press the plus button to open Add or import, and choose your source."
+ },
+ {
+  "who": "04-02",
+  "voice": "af_heart",
+  "text": "For GitHub, authorize your account, pick the repository, and import its default branch."
+ },
+ {
+  "who": "04-03",
+  "voice": "af_heart",
+  "text": "Or upload a ZIP, or a folder up to sixty megabytes. Leave out dependencies, builds, and secrets."
+ },
+ {
+  "who": "04-04",
+  "voice": "af_heart",
+  "text": "Your project opens in the builder, and shows up in My projects."
+ },
+ {
+  "who": "05-00",
+  "voice": "af_heart",
+  "text": "Build-Dozify docs, lesson five. Build, preview, and refine."
+ },
+ {
+  "who": "05-01",
+  "voice": "af_heart",
+  "text": "Start with a specific prompt, like a booking app for a barber shop, with a staff dashboard."
+ },
+ {
+  "who": "05-02",
+  "voice": "af_heart",
+  "text": "Use Plan to review the work first. Then the agents write the files, and check them."
+ },
+ {
+  "who": "05-03",
+  "voice": "af_heart",
+  "text": "Try the main workflow in the preview, at desktop and phone widths."
+ },
+ {
+  "who": "05-04",
+  "voice": "af_heart",
+  "text": "Then ask for one specific change at a time, and review the code whenever you like."
+ },
+ {
+  "who": "06-00",
+  "voice": "af_heart",
+  "text": "Build-Dozify docs, lesson six. Data, sign-in, and integrations."
+ },
+ {
+  "who": "06-01",
+  "voice": "af_heart",
+  "text": "Ask for a project database when users need to keep records between visits."
+ },
+ {
+  "who": "06-02",
+  "voice": "af_heart",
+  "text": "Name the records, and say who can view, add, change, or delete them."
+ },
+ {
+  "who": "06-03",
+  "voice": "af_heart",
+  "text": "Test a signed-out visitor, a regular user, and an admin before you publish."
+ },
+ {
+  "who": "06-04",
+  "voice": "af_heart",
+  "text": "Configure email, payments, and other services first, and keep secret keys in settings."
+ },
+ {
+  "who": "07-00",
+  "voice": "af_heart",
+  "text": "Build-Dozify docs, lesson seven. Connect GitHub and export your work."
+ },
+ {
+  "who": "07-01",
+  "voice": "af_heart",
+  "text": "Open the GitHub controls, and authorize repository access."
+ },
+ {
+  "who": "07-02",
+  "voice": "af_heart",
+  "text": "Link a repository, or create a new private one. Choose to push directly, or through a pull request."
+ },
+ {
+  "who": "07-03",
+  "voice": "af_heart",
+  "text": "You can also export the project, and run it with your framework's own tools."
+ },
+ {
+  "who": "08-00",
+  "voice": "af_heart",
+  "text": "Build-Dozify docs, lesson eight. Publish, domains, and SEO."
+ },
+ {
+  "who": "08-01",
+  "voice": "af_heart",
+  "text": "When the main workflow works, press Publish, and test the live link in a new window."
+ },
+ {
+  "who": "08-02",
+  "voice": "af_heart",
+  "text": "For a custom domain, follow the DNS steps in the publishing settings, and wait for verification."
+ },
+ {
+  "who": "08-03",
+  "voice": "af_heart",
+  "text": "Set a title, description, favicon, and share image in the SEO settings."
+ },
+ {
+  "who": "08-04",
+  "voice": "af_heart",
+  "text": "Run the SEO report after publishing, fix the issues, publish again, and rescan."
+ },
+ {
+  "who": "09-00",
+  "voice": "af_heart",
+  "text": "Build-Dozify docs, lesson nine. Choose an AI model."
+ },
+ {
+  "who": "09-01",
+  "voice": "af_heart",
+  "text": "Open the model picker in the composer, to see the models your workspace can use."
+ },
+ {
+  "who": "09-02",
+  "voice": "af_heart",
+  "text": "Use a fast model for small edits. For a tricky bug or a big change, try a reasoning model."
+ },
+ {
+  "who": "09-03",
+  "voice": "af_heart",
+  "text": "Or keep Default model, and Build-Dozify picks for you."
+ },
+ {
+  "who": "10-00",
+  "voice": "af_heart",
+  "text": "Build-Dozify docs, lesson ten. Plans, credits, and add-ons."
+ },
+ {
+  "who": "10-01",
+  "voice": "af_heart",
+  "text": "Open your account menu to see your credits, and check your balance before a big run."
+ },
+ {
+  "who": "10-02",
+  "voice": "af_heart",
+  "text": "Open Plans and Credit Top-Ups to compare plans, and add credit packs."
+ },
+ {
+  "who": "10-03",
+  "voice": "af_heart",
+  "text": "Pay with mobile money, M-Pesa, or card. Domains and other add-ons have their own prices."
+ },
+ {
+  "who": "11-00",
+  "voice": "af_heart",
+  "text": "Build-Dozify docs, lesson eleven. Practice course: build a small app."
+ },
+ {
+  "who": "11-01",
+  "voice": "af_heart",
+  "text": "Lesson one. Build one useful screen, like a book tracker with a form and a list."
+ },
+ {
+  "who": "11-02",
+  "voice": "af_heart",
+  "text": "Lesson two. Add a database, create and edit a book, then reload to check it's saved."
+ },
+ {
+  "who": "11-03",
+  "voice": "af_heart",
+  "text": "Lesson three. Check the preview at phone width, and test two accounts."
+ },
+ {
+  "who": "11-04",
+  "voice": "af_heart",
+  "text": "Lesson four. Add an SEO title and image, publish, and test the live link in a private window."
+ },
+ {
+  "who": "12-00",
+  "voice": "af_heart",
+  "text": "Build-Dozify docs, lesson twelve. Troubleshooting."
+ },
+ {
+  "who": "12-01",
+  "voice": "af_heart",
+  "text": "Repository list empty? Check the GitHub account, grant access to the repo, and refresh."
+ },
+ {
+  "who": "12-02",
+  "voice": "af_heart",
+  "text": "Preview failing? Read the framework and error text, and ask the builder to fix that exact error."
+ },
+ {
+  "who": "12-03",
+  "voice": "af_heart",
+  "text": "Missing project? Check your workspace, and the My projects filter."
+ },
+ {
+  "who": "12-04",
+  "voice": "af_heart",
+  "text": "Build stopped? Check the error and your credits. Still stuck? Contact support, with the project name and the error."
+ },
+ {
+  "who": "13-00",
+  "voice": "af_heart",
+  "text": "Build-Dozify docs, lesson thirteen. Pricing plans."
+ },
+ {
+  "who": "13-01",
+  "voice": "af_heart",
+  "text": "Every plan includes monthly credits. Free gives you fifteen credits a month to try it out."
+ },
+ {
+  "who": "13-02",
+  "voice": "af_heart",
+  "text": "Starter adds private projects, GitHub sync, and AI SEO. Pro adds priority and self-healing. Team adds seats."
+ },
+ {
+  "who": "13-03",
+  "voice": "af_heart",
+  "text": "Prices show in your own currency, and you can pay with mobile money or card."
+ },
+ {
+  "who": "14-00",
+  "voice": "af_heart",
+  "text": "Build-Dozify docs, lesson fourteen. Contact support."
+ },
+ {
+  "who": "14-01",
+  "voice": "af_heart",
+  "text": "Didn't find your answer? Send a message from the docs, and a ticket is opened for you."
+ },
+ {
+  "who": "14-02",
+  "voice": "af_heart",
+  "text": "Choose a topic, like a technical issue or billing, and describe the action, project, and error."
+ },
+ {
+  "who": "14-03",
+  "voice": "af_heart",
+  "text": "We reply by email. You can also write to support at build-dozify dot com."
+ },
+ {
+  "who": "end",
+  "voice": "af_heart",
+  "text": "Find every guide at build-dozify dot com slash docs. Happy building."
+ }
+]

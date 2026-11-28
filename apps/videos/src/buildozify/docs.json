@@ -1,0 +1,2109 @@
+{
+ "recordings": {
+  "build": "20261128-0856-42.7040931.mp4",
+  "gallery": "20261128-0905-03.6905079.mp4",
+  "settings": "20261128-0913-16.2842014.mp4"
+ },
+ "lessons": [
+  {
+   "n": 1,
+   "slug": "get-started",
+   "name": "Get started",
+   "done": 34.39,
+   "music": "music-docs-01.wav",
+   "voAt": [
+    0.3,
+    4.31,
+    8.72,
+    13.07,
+    20.81,
+    28.44
+   ],
+   "voSeconds": [
+    3.01,
+    3.41,
+    3.35,
+    6.74,
+    6.63,
+    4.65
+   ],
+   "voFiles": [
+    "vo-docs/01-00.wav",
+    "vo-docs/01-01.wav",
+    "vo-docs/01-02.wav",
+    "vo-docs/01-03.wav",
+    "vo-docs/01-04.wav",
+    "vo-docs/end.wav"
+   ],
+   "scenes": [
+    {
+     "kind": "title",
+     "at": 0,
+     "len": 4.01,
+     "lines": [
+      "Get",
+      "started."
+     ],
+     "kicker": "Docs \u00b7 Lesson 01"
+    },
+    {
+     "kind": "clips",
+     "at": 4.01,
+     "len": 4.41,
+     "kicker": "Lesson 01 \u00b7 Get started",
+     "text": "Sign in.",
+     "hi": [
+      "in."
+     ],
+     "shots": [
+      {
+       "file": "tut/login.mp4",
+       "span": 5,
+       "len": 4.41,
+       "zoom": [
+        0.75,
+        0.45,
+        1.5
+       ],
+       "px": 0.75,
+       "label": "Sign in"
+      }
+     ]
+    },
+    {
+     "kind": "clips",
+     "at": 8.42,
+     "len": 4.35,
+     "kicker": "Lesson 01 \u00b7 Get started",
+     "text": "Pick web or mobile.",
+     "hi": [
+      "mobile."
+     ],
+     "shots": [
+      {
+       "file": "docs/build-0-4.mp4",
+       "span": 4,
+       "len": 4.35,
+       "zoom": [
+        0.42,
+        0.38,
+        1.7
+       ],
+       "px": 0.45,
+       "label": "Web app or mobile app",
+       "rec": "build",
+       "from": 0,
+       "to": 4
+      }
+     ]
+    },
+    {
+     "kind": "clips",
+     "at": 12.77,
+     "len": 7.74,
+     "kicker": "Lesson 01 \u00b7 Get started",
+     "text": "Describe the first workflow.",
+     "hi": [
+      "workflow."
+     ],
+     "shots": [
+      {
+       "file": "docs/build-4-48.mp4",
+       "span": 44,
+       "len": 7.74,
+       "zoom": [
+        0.6,
+        0.42,
+        1.6
+       ],
+       "px": 0.52,
+       "label": "Your prompt",
+       "rec": "build",
+       "from": 4,
+       "to": 48
+      }
+     ]
+    },
+    {
+     "kind": "clips",
+     "at": 20.51,
+     "len": 7.63,
+     "kicker": "Lesson 01 \u00b7 Get started",
+     "text": "Or start from a template.",
+     "hi": [
+      "template."
+     ],
+     "shots": [
+      {
+       "file": "docs/gallery-278-288.mp4",
+       "span": 10,
+       "len": 3.81,
+       "zoom": [
+        0.5,
+        0.4,
+        1.1
+       ],
+       "px": 0.45,
+       "label": "Templates",
+       "rec": "gallery",
+       "from": 278,
+       "to": 288
+      },
+      {
+       "file": "docs/gallery-120-136.mp4",
+       "span": 16,
+       "len": 3.81,
+       "zoom": [
+        0.5,
+        0.4,
+        1.1
+       ],
+       "px": 0.4,
+       "label": "My projects",
+       "rec": "gallery",
+       "from": 120,
+       "to": 136
+      }
+     ]
+    },
+    {
+     "kind": "end",
+     "at": 28.14,
+     "len": 6.25
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "slug": "what-you-can-build",
+   "name": "What you can build",
+   "done": 35.87,
+   "music": "music-docs-02.wav",
+   "voAt": [
+    0.3,
+    4.39,
+    10.79,
+    16.4,
+    22.86,
+    29.92
+   ],
+   "voSeconds": [
+    3.09,
+    3.9,
+    4.61,
+    5.46,
+    6.06,
+    4.65
+   ],
+   "voFiles": [
+    "vo-docs/02-00.wav",
+    "vo-docs/02-01.wav",
+    "vo-docs/02-02.wav",
+    "vo-docs/02-03.wav",
+    "vo-docs/02-04.wav",
+    "vo-docs/end.wav"
+   ],
+   "scenes": [
+    {
+     "kind": "title",
+     "at": 0,
+     "len": 4.09,
+     "lines": [
+      "What you",
+      "can build."
+     ],
+     "kicker": "Docs \u00b7 Lesson 02"
+    },
+    {
+     "kind": "clips",
+     "at": 4.09,
+     "len": 6.4,
+     "kicker": "Lesson 02 \u00b7 What you can build",
+     "text": "Websites.",
+     "hi": [
+      "Websites."
+     ],
+     "shots": [
+      {
+       "file": "docs/gallery-12-18.mp4",
+       "span": 6,
+       "len": 3.2,
+       "zoom": [
+        0.5,
+        0.5,
+        1.05
+       ],
+       "px": 0.25,
+       "label": "Business site",
+       "rec": "gallery",
+       "from": 12,
+       "to": 18
+      },
+      {
+       "file": "docs/gallery-62-64_5.mp4",
+       "span": 2.5,
+       "len": 3.2,
+       "zoom": [
+        0.5,
+        0.5,
+        1.05
+       ],
+       "px": 0.33,
+       "label": "Portfolio",
+       "rec": "gallery",
+       "from": 62,
+       "to": 64.5
+      }
+     ]
+    },
+    {
+     "kind": "clips",
+     "at": 10.49,
+     "len": 5.61,
+     "kicker": "Lesson 02 \u00b7 What you can build",
+     "text": "Dashboards and tools.",
+     "hi": [
+      "tools."
+     ],
+     "shots": [
+      {
+       "file": "docs/gallery-264-268.mp4",
+       "span": 4,
+       "len": 5.61,
+       "zoom": [
+        0.5,
+        0.5,
+        1.05
+       ],
+       "px": 0.3,
+       "label": "SaaS dashboard",
+       "rec": "gallery",
+       "from": 264,
+       "to": 268
+      }
+     ]
+    },
+    {
+     "kind": "clips",
+     "at": 16.1,
+     "len": 6.46,
+     "kicker": "Lesson 02 \u00b7 What you can build",
+     "text": "Booking apps and stores.",
+     "hi": [
+      "stores."
+     ],
+     "shots": [
+      {
+       "file": "docs/build-321-345.mp4",
+       "span": 24,
+       "len": 3.23,
+       "zoom": [
+        0.59,
+        0.5,
+        1.6
+       ],
+       "px": 0.59,
+       "label": "Booking app",
+       "rec": "build",
+       "from": 321,
+       "to": 345
+      },
+      {
+       "file": "docs/build-364_5-368.mp4",
+       "span": 3.5,
+       "len": 3.23,
+       "zoom": [
+        0.62,
+        0.45,
+        1.15
+       ],
+       "px": 0.5,
+       "label": "Web version",
+       "rec": "build",
+       "from": 364.5,
+       "to": 368
+      }
+     ]
+    },
+    {
+     "kind": "clips",
+     "at": 22.56,
+     "len": 7.06,
+     "kicker": "Lesson 02 \u00b7 What you can build",
+     "text": "Mobile apps.",
+     "hi": [
+      "Mobile"
+     ],
+     "shots": [
+      {
+       "file": "docs/gallery-200-212.mp4",
+       "span": 12,
+       "len": 7.06,
+       "zoom": [
+        0.5,
+        0.5,
+        1.3
+       ],
+       "px": 0.5,
+       "label": "Mobile app",
+       "rec": "gallery",
+       "from": 200,
+       "to": 212
+      }
+     ]
+    },
+    {
+     "kind": "end",
+     "at": 29.62,
+     "len": 6.25
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "slug": "languages",
+   "name": "Languages and preview support",
+   "done": 32.77,
+   "music": "music-docs-03.wav",
+   "voAt": [
+    0.3,
+    5.55,
+    12.29,
+    19.8,
+    26.82
+   ],
+   "voSeconds": [
+    4.25,
+    5.74,
+    6.51,
+    6.02,
+    4.65
+   ],
+   "voFiles": [
+    "vo-docs/03-00.wav",
+    "vo-docs/03-01.wav",
+    "vo-docs/03-02.wav",
+    "vo-docs/03-03.wav",
+    "vo-docs/end.wav"
+   ],
+   "scenes": [
+    {
+     "kind": "title",
+     "at": 0,
+     "len": 5.25,
+     "lines": [
+      "Languages",
+      "and preview."
+     ],
+     "kicker": "Docs \u00b7 Lesson 03"
+    },
+    {
+     "kind": "clips",
+     "at": 5.25,
+     "len": 6.74,
+     "kicker": "Lesson 03",
+     "text": "React and TypeScript.",
+     "hi": [
+      "TypeScript."
+     ],
+     "shots": [
+      {
+       "file": "tut/doc-03.mp4",
+       "span": 3.5,
+       "len": 6.74,
+       "zoom": [
+        0.27,
+        0.42,
+        1.55
+       ],
+       "px": 0.31,
+       "label": "Docs: Languages"
+      }
+     ]
+    },
+    {
+     "kind": "clips",
+     "at": 11.99,
+     "len": 7.51,
+     "kicker": "Lesson 03",
+     "text": "A live preview.",
+     "hi": [
+      "preview."
+     ],
+     "shots": [
+      {
+       "file": "docs/build-306-313.mp4",
+       "span": 7,
+       "len": 3.75,
+       "zoom": [
+        0.45,
+        0.2,
+        1.8
+       ],
+       "px": 0.45,
+       "label": "Switch device",
+       "rec": "build",
+       "from": 306,
+       "to": 313
+      },
+      {
+       "file": "docs/build-321-345.mp4",
+       "span": 24,
+       "len": 3.75,
+       "zoom": [
+        0.59,
+        0.5,
+        1.6
+       ],
+       "px": 0.59,
+       "label": "Mobile preview",
+       "rec": "build",
+       "from": 321,
+       "to": 345
+      }
+     ]
+    },
+    {
+     "kind": "clips",
+     "at": 19.5,
+     "len": 7.02,
+     "kicker": "Lesson 03",
+     "text": "Your code, your way.",
+     "hi": [
+      "code,"
+     ],
+     "shots": [
+      {
+       "file": "docs/settings-32-38.mp4",
+       "span": 6,
+       "len": 7.02,
+       "zoom": [
+        0.6,
+        0.4,
+        1.2
+       ],
+       "px": 0.6,
+       "label": "Code view",
+       "rec": "settings",
+       "from": 32,
+       "to": 38
+      }
+     ]
+    },
+    {
+     "kind": "end",
+     "at": 26.52,
+     "len": 6.25
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "slug": "import",
+   "name": "Import from GitHub, ZIP, or folder",
+   "done": 36.12,
+   "music": "music-docs-04.wav",
+   "voAt": [
+    0.3,
+    5.84,
+    11.64,
+    17.95,
+    25.56,
+    30.17
+   ],
+   "voSeconds": [
+    4.54,
+    4.8,
+    5.31,
+    6.61,
+    3.61,
+    4.65
+   ],
+   "voFiles": [
+    "vo-docs/04-00.wav",
+    "vo-docs/04-01.wav",
+    "vo-docs/04-02.wav",
+    "vo-docs/04-03.wav",
+    "vo-docs/04-04.wav",
+    "vo-docs/end.wav"
+   ],
+   "scenes": [
+    {
+     "kind": "title",
+     "at": 0,
+     "len": 5.54,
+     "lines": [
+      "Import",
+      "your code."
+     ],
+     "kicker": "Docs \u00b7 Lesson 04"
+    },
+    {
+     "kind": "clips",
+     "at": 5.54,
+     "len": 5.8,
+     "kicker": "Lesson 04",
+     "text": "Open Add or import.",
+     "hi": [
+      "import."
+     ],
+     "shots": [
+      {
+       "file": "tut/import-menu.mp4",
+       "span": 3,
+       "len": 5.8,
+       "zoom": [
+        0.36,
+        0.78,
+        1.8
+       ],
+       "px": 0.38,
+       "label": "Add or import"
+      }
+     ]
+    },
+    {
+     "kind": "clips",
+     "at": 11.34,
+     "len": 6.31,
+     "kicker": "Lesson 04",
+     "text": "From GitHub.",
+     "hi": [
+      "GitHub."
+     ],
+     "shots": [
+      {
+       "file": "docs/settings-266-296.mp4",
+       "span": 30,
+       "len": 6.31,
+       "zoom": [
+        0.5,
+        0.45,
+        1.4
+       ],
+       "px": 0.5,
+       "label": "GitHub access",
+       "rec": "settings",
+       "from": 266,
+       "to": 296
+      }
+     ]
+    },
+    {
+     "kind": "clips",
+     "at": 17.65,
+     "len": 7.61,
+     "kicker": "Lesson 04",
+     "text": "ZIP or folder.",
+     "hi": [
+      "folder."
+     ],
+     "shots": [
+      {
+       "file": "tut/doc-04.mp4",
+       "span": 3.5,
+       "len": 7.61,
+       "zoom": [
+        0.27,
+        0.42,
+        1.55
+       ],
+       "px": 0.31,
+       "label": "Docs: Import"
+      }
+     ]
+    },
+    {
+     "kind": "clips",
+     "at": 25.26,
+     "len": 4.61,
+     "kicker": "Lesson 04",
+     "text": "Keep building.",
+     "hi": [
+      "building."
+     ],
+     "shots": [
+      {
+       "file": "docs/gallery-120-136.mp4",
+       "span": 16,
+       "len": 4.61,
+       "zoom": [
+        0.5,
+        0.4,
+        1.1
+       ],
+       "px": 0.4,
+       "label": "My projects",
+       "rec": "gallery",
+       "from": 120,
+       "to": 136
+      }
+     ]
+    },
+    {
+     "kind": "end",
+     "at": 29.87,
+     "len": 6.25
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "slug": "workflow",
+   "name": "Build, preview, and refine",
+   "done": 36.39,
+   "music": "music-docs-05.wav",
+   "voAt": [
+    0.3,
+    5.27,
+    11.24,
+    17.64,
+    24.04,
+    30.44
+   ],
+   "voSeconds": [
+    3.97,
+    4.97,
+    4.69,
+    3.73,
+    4.59,
+    4.65
+   ],
+   "voFiles": [
+    "vo-docs/05-00.wav",
+    "vo-docs/05-01.wav",
+    "vo-docs/05-02.wav",
+    "vo-docs/05-03.wav",
+    "vo-docs/05-04.wav",
+    "vo-docs/end.wav"
+   ],
+   "scenes": [
+    {
+     "kind": "title",
+     "at": 0,
+     "len": 4.97,
+     "lines": [
+      "Build, preview,",
+      "and refine."
+     ],
+     "kicker": "Docs \u00b7 Lesson 05"
+    },
+    {
+     "kind": "clips",
+     "at": 4.97,
+     "len": 5.97,
+     "kicker": "Lesson 05",
+     "text": "Write a specific prompt.",
+     "hi": [
+      "specific"
+     ],
+     "shots": [
+      {
+       "file": "docs/build-4-48.mp4",
+       "span": 44,
+       "len": 5.97,
+       "zoom": [
+        0.6,
+        0.42,
+        1.6
+       ],
+       "px": 0.52,
+       "label": "Prompt",
+       "rec": "build",
+       "from": 4,
+       "to": 48
+      }
+     ]
+    },
+    {
+     "kind": "clips",
+     "at": 10.94,
+     "len": 6.4,
+     "kicker": "Lesson 05",
+     "text": "Plan, then build.",
+     "hi": [
+      "build."
+     ],
+     "shots": [
+      {
+       "file": "docs/build-170-200.mp4",
+       "span": 30,
+       "len": 3.2,
+       "zoom": [
+        0.12,
+        0.45,
+        1.9
+       ],
+       "px": 0.15,
+       "label": "The plan",
+       "rec": "build",
+       "from": 170,
+       "to": 200
+      },
+      {
+       "file": "docs/build-278-284.mp4",
+       "span": 6,
+       "len": 3.2,
+       "zoom": [
+        0.12,
+        0.45,
+        1.9
+       ],
+       "px": 0.15,
+       "label": "What will change",
+       "rec": "build",
+       "from": 278,
+       "to": 284
+      }
+     ]
+    },
+    {
+     "kind": "clips",
+     "at": 17.34,
+     "len": 6.4,
+     "kicker": "Lesson 05",
+     "text": "Test the preview.",
+     "hi": [
+      "preview."
+     ],
+     "shots": [
+      {
+       "file": "docs/build-321-345.mp4",
+       "span": 24,
+       "len": 3.2,
+       "zoom": [
+        0.59,
+        0.5,
+        1.6
+       ],
+       "px": 0.59,
+       "label": "Phone",
+       "rec": "build",
+       "from": 321,
+       "to": 345
+      },
+      {
+       "file": "docs/build-364_5-368.mp4",
+       "span": 3.5,
+       "len": 3.2,
+       "zoom": [
+        0.62,
+        0.45,
+        1.15
+       ],
+       "px": 0.5,
+       "label": "Desktop",
+       "rec": "build",
+       "from": 364.5,
+       "to": 368
+      }
+     ]
+    },
+    {
+     "kind": "clips",
+     "at": 23.74,
+     "len": 6.4,
+     "kicker": "Lesson 05",
+     "text": "Refine one change at a time.",
+     "hi": [
+      "one"
+     ],
+     "shots": [
+      {
+       "file": "docs/settings-338-352.mp4",
+       "span": 14,
+       "len": 3.2,
+       "zoom": [
+        0.15,
+        0.85,
+        2.0
+       ],
+       "px": 0.16,
+       "label": "Ask for a change",
+       "rec": "settings",
+       "from": 338,
+       "to": 352
+      },
+      {
+       "file": "docs/settings-32-38.mp4",
+       "span": 6,
+       "len": 3.2,
+       "zoom": [
+        0.6,
+        0.4,
+        1.2
+       ],
+       "px": 0.6,
+       "label": "Code",
+       "rec": "settings",
+       "from": 32,
+       "to": 38
+      }
+     ]
+    },
+    {
+     "kind": "end",
+     "at": 30.14,
+     "len": 6.25
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "slug": "data",
+   "name": "Data, sign-in, and integrations",
+   "done": 34.98,
+   "music": "music-docs-06.wav",
+   "voAt": [
+    0.3,
+    5.87,
+    12.27,
+    17.22,
+    22.76,
+    29.03
+   ],
+   "voSeconds": [
+    4.57,
+    4.29,
+    3.95,
+    4.54,
+    5.27,
+    4.65
+   ],
+   "voFiles": [
+    "vo-docs/06-00.wav",
+    "vo-docs/06-01.wav",
+    "vo-docs/06-02.wav",
+    "vo-docs/06-03.wav",
+    "vo-docs/06-04.wav",
+    "vo-docs/end.wav"
+   ],
+   "scenes": [
+    {
+     "kind": "title",
+     "at": 0,
+     "len": 5.57,
+     "lines": [
+      "Data, sign-in,",
+      "integrations."
+     ],
+     "kicker": "Docs \u00b7 Lesson 06"
+    },
+    {
+     "kind": "clips",
+     "at": 5.57,
+     "len": 6.4,
+     "kicker": "Lesson 06",
+     "text": "Add a database.",
+     "hi": [
+      "database."
+     ],
+     "shots": [
+      {
+       "file": "docs/settings-338-352.mp4",
+       "span": 14,
+       "len": 3.2,
+       "zoom": [
+        0.15,
+        0.85,
+        2.0
+       ],
+       "px": 0.16,
+       "label": "Ask in chat",
+       "rec": "settings",
+       "from": 338,
+       "to": 352
+      },
+      {
+       "file": "docs/settings-20-24.mp4",
+       "span": 4,
+       "len": 3.2,
+       "zoom": [
+        0.6,
+        0.35,
+        1.5
+       ],
+       "px": 0.6,
+       "label": "Database",
+       "rec": "settings",
+       "from": 20,
+       "to": 24
+      }
+     ]
+    },
+    {
+     "kind": "clips",
+     "at": 11.97,
+     "len": 4.95,
+     "kicker": "Lesson 06",
+     "text": "Name your records.",
+     "hi": [
+      "records."
+     ],
+     "shots": [
+      {
+       "file": "docs/settings-324-330.mp4",
+       "span": 6,
+       "len": 4.95,
+       "zoom": [
+        0.5,
+        0.35,
+        1.3
+       ],
+       "px": 0.45,
+       "label": "Tables",
+       "rec": "settings",
+       "from": 324,
+       "to": 330
+      }
+     ]
+    },
+    {
+     "kind": "clips",
+     "at": 16.92,
+     "len": 5.54,
+     "kicker": "Lesson 06",
+     "text": "Test every role.",
+     "hi": [
+      "role."
+     ],
+     "shots": [
+      {
+       "file": "tut/login.mp4",
+       "span": 5,
+       "len": 5.54,
+       "zoom": [
+        0.75,
+        0.45,
+        1.5
+       ],
+       "px": 0.75,
+       "label": "Sign-in"
+      }
+     ]
+    },
+    {
+     "kind": "clips",
+     "at": 22.46,
+     "len": 6.27,
+     "kicker": "Lesson 06",
+     "text": "Set up services.",
+     "hi": [
+      "services."
+     ],
+     "shots": [
+      {
+       "file": "tut/doc-06.mp4",
+       "span": 3.5,
+       "len": 6.27,
+       "zoom": [
+        0.27,
+        0.42,
+        1.55
+       ],
+       "px": 0.31,
+       "label": "Docs: Data"
+      }
+     ]
+    },
+    {
+     "kind": "end",
+     "at": 28.73,
+     "len": 6.25
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "slug": "github",
+   "name": "Connect GitHub and export your work",
+   "done": 28.86,
+   "music": "music-docs-07.wav",
+   "voAt": [
+    0.3,
+    5.8,
+    10.6,
+    17.81,
+    22.91
+   ],
+   "voSeconds": [
+    4.5,
+    3.8,
+    6.21,
+    4.1,
+    4.65
+   ],
+   "voFiles": [
+    "vo-docs/07-00.wav",
+    "vo-docs/07-01.wav",
+    "vo-docs/07-02.wav",
+    "vo-docs/07-03.wav",
+    "vo-docs/end.wav"
+   ],
+   "scenes": [
+    {
+     "kind": "title",
+     "at": 0,
+     "len": 5.5,
+     "lines": [
+      "GitHub",
+      "and export."
+     ],
+     "kicker": "Docs \u00b7 Lesson 07"
+    },
+    {
+     "kind": "clips",
+     "at": 5.5,
+     "len": 4.8,
+     "kicker": "Lesson 07",
+     "text": "Connect GitHub.",
+     "hi": [
+      "GitHub."
+     ],
+     "shots": [
+      {
+       "file": "docs/settings-266-296.mp4",
+       "span": 30,
+       "len": 4.8,
+       "zoom": [
+        0.5,
+        0.45,
+        1.4
+       ],
+       "px": 0.5,
+       "label": "GitHub sync",
+       "rec": "settings",
+       "from": 266,
+       "to": 296
+      }
+     ]
+    },
+    {
+     "kind": "clips",
+     "at": 10.3,
+     "len": 7.21,
+     "kicker": "Lesson 07",
+     "text": "Pick a repo and branch.",
+     "hi": [
+      "branch."
+     ],
+     "shots": [
+      {
+       "file": "tut/doc-07.mp4",
+       "span": 3.5,
+       "len": 7.21,
+       "zoom": [
+        0.27,
+        0.42,
+        1.55
+       ],
+       "px": 0.31,
+       "label": "Docs: GitHub"
+      }
+     ]
+    },
+    {
+     "kind": "clips",
+     "at": 17.51,
+     "len": 5.1,
+     "kicker": "Lesson 07",
+     "text": "Take it anywhere.",
+     "hi": [
+      "anywhere."
+     ],
+     "shots": [
+      {
+       "file": "docs/settings-32-38.mp4",
+       "span": 6,
+       "len": 5.1,
+       "zoom": [
+        0.6,
+        0.4,
+        1.2
+       ],
+       "px": 0.6,
+       "label": "Your code",
+       "rec": "settings",
+       "from": 32,
+       "to": 38
+      }
+     ]
+    },
+    {
+     "kind": "end",
+     "at": 22.61,
+     "len": 6.25
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "slug": "publish",
+   "name": "Publish, domains, and SEO",
+   "done": 35.68,
+   "music": "music-docs-08.wav",
+   "voAt": [
+    0.3,
+    5.23,
+    10.73,
+    17.81,
+    23.27,
+    29.73
+   ],
+   "voSeconds": [
+    3.93,
+    4.5,
+    6.08,
+    4.46,
+    5.46,
+    4.65
+   ],
+   "voFiles": [
+    "vo-docs/08-00.wav",
+    "vo-docs/08-01.wav",
+    "vo-docs/08-02.wav",
+    "vo-docs/08-03.wav",
+    "vo-docs/08-04.wav",
+    "vo-docs/end.wav"
+   ],
+   "scenes": [
+    {
+     "kind": "title",
+     "at": 0,
+     "len": 4.93,
+     "lines": [
+      "Publish,",
+      "domains, SEO."
+     ],
+     "kicker": "Docs \u00b7 Lesson 08"
+    },
+    {
+     "kind": "clips",
+     "at": 4.93,
+     "len": 5.5,
+     "kicker": "Lesson 08 \u00b7 Publish, domains, and SEO",
+     "text": "Publish.",
+     "hi": [
+      "Publish."
+     ],
+     "shots": [
+      {
+       "file": "docs/settings-0-6.mp4",
+       "span": 6,
+       "len": 5.5,
+       "zoom": [
+        0.84,
+        0.32,
+        1.7
+       ],
+       "px": 0.82,
+       "label": "Published",
+       "rec": "settings",
+       "from": 0,
+       "to": 6
+      }
+     ]
+    },
+    {
+     "kind": "clips",
+     "at": 10.43,
+     "len": 7.08,
+     "kicker": "Lesson 08 \u00b7 Publish, domains, and SEO",
+     "text": "Add your domain.",
+     "hi": [
+      "domain."
+     ],
+     "shots": [
+      {
+       "file": "docs/settings-55-63.mp4",
+       "span": 8,
+       "len": 7.08,
+       "zoom": [
+        0.45,
+        0.35,
+        1.4
+       ],
+       "px": 0.45,
+       "label": "Domains",
+       "rec": "settings",
+       "from": 55,
+       "to": 63
+      }
+     ]
+    },
+    {
+     "kind": "clips",
+     "at": 17.51,
+     "len": 5.46,
+     "kicker": "Lesson 08 \u00b7 Publish, domains, and SEO",
+     "text": "Set up SEO.",
+     "hi": [
+      "SEO."
+     ],
+     "shots": [
+      {
+       "file": "docs/settings-130-150.mp4",
+       "span": 20,
+       "len": 5.46,
+       "zoom": [
+        0.45,
+        0.38,
+        1.4
+       ],
+       "px": 0.45,
+       "label": "SEO & sharing",
+       "rec": "settings",
+       "from": 130,
+       "to": 150
+      }
+     ]
+    },
+    {
+     "kind": "clips",
+     "at": 22.97,
+     "len": 6.46,
+     "kicker": "Lesson 08 \u00b7 Publish, domains, and SEO",
+     "text": "Scan and fix.",
+     "hi": [
+      "fix."
+     ],
+     "shots": [
+      {
+       "file": "docs/settings-160-185.mp4",
+       "span": 25,
+       "len": 3.23,
+       "zoom": [
+        0.45,
+        0.38,
+        1.4
+       ],
+       "px": 0.45,
+       "label": "AI SEO analyzer",
+       "rec": "settings",
+       "from": 160,
+       "to": 185
+      },
+      {
+       "file": "docs/build-158-164.mp4",
+       "span": 6,
+       "len": 3.23,
+       "zoom": [
+        0.5,
+        0.45,
+        1.3
+       ],
+       "px": 0.5,
+       "label": "Search engines",
+       "rec": "build",
+       "from": 158,
+       "to": 164
+      }
+     ]
+    },
+    {
+     "kind": "end",
+     "at": 29.43,
+     "len": 6.25
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "slug": "models",
+   "name": "Choose an AI model",
+   "done": 27.28,
+   "music": "music-docs-09.wav",
+   "voAt": [
+    0.3,
+    4.8,
+    10.24,
+    17.09,
+    21.33
+   ],
+   "voSeconds": [
+    3.5,
+    4.44,
+    5.85,
+    3.24,
+    4.65
+   ],
+   "voFiles": [
+    "vo-docs/09-00.wav",
+    "vo-docs/09-01.wav",
+    "vo-docs/09-02.wav",
+    "vo-docs/09-03.wav",
+    "vo-docs/end.wav"
+   ],
+   "scenes": [
+    {
+     "kind": "title",
+     "at": 0,
+     "len": 4.5,
+     "lines": [
+      "Choose an",
+      "AI model."
+     ],
+     "kicker": "Docs \u00b7 Lesson 09"
+    },
+    {
+     "kind": "clips",
+     "at": 4.5,
+     "len": 5.44,
+     "kicker": "Lesson 09 \u00b7 Choose an AI model",
+     "text": "Open the model picker.",
+     "hi": [
+      "picker."
+     ],
+     "shots": [
+      {
+       "file": "tut/model-menu.mp4",
+       "span": 3,
+       "len": 5.44,
+       "zoom": [
+        0.45,
+        0.35,
+        1.7
+       ],
+       "px": 0.45,
+       "label": "Model picker"
+      }
+     ]
+    },
+    {
+     "kind": "clips",
+     "at": 9.94,
+     "len": 6.85,
+     "kicker": "Lesson 09 \u00b7 Choose an AI model",
+     "text": "Fast or deep.",
+     "hi": [
+      "deep."
+     ],
+     "shots": [
+      {
+       "file": "tut/doc-09.mp4",
+       "span": 3.5,
+       "len": 6.85,
+       "zoom": [
+        0.27,
+        0.42,
+        1.55
+       ],
+       "px": 0.31,
+       "label": "Docs: Models"
+      }
+     ]
+    },
+    {
+     "kind": "clips",
+     "at": 16.79,
+     "len": 4.24,
+     "kicker": "Lesson 09 \u00b7 Choose an AI model",
+     "text": "Or keep the default.",
+     "hi": [
+      "default."
+     ],
+     "shots": [
+      {
+       "file": "docs/build-4-48.mp4",
+       "span": 44,
+       "len": 4.24,
+       "zoom": [
+        0.6,
+        0.42,
+        1.6
+       ],
+       "px": 0.52,
+       "label": "Default model",
+       "rec": "build",
+       "from": 4,
+       "to": 48
+      }
+     ]
+    },
+    {
+     "kind": "end",
+     "at": 21.03,
+     "len": 6.25
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "slug": "credits",
+   "name": "Plans, credits, and add-ons",
+   "done": 28.81,
+   "music": "music-docs-10.wav",
+   "voAt": [
+    0.3,
+    5.29,
+    10.81,
+    16.08,
+    22.86
+   ],
+   "voSeconds": [
+    3.99,
+    4.52,
+    4.27,
+    5.78,
+    4.65
+   ],
+   "voFiles": [
+    "vo-docs/10-00.wav",
+    "vo-docs/10-01.wav",
+    "vo-docs/10-02.wav",
+    "vo-docs/10-03.wav",
+    "vo-docs/end.wav"
+   ],
+   "scenes": [
+    {
+     "kind": "title",
+     "at": 0,
+     "len": 4.99,
+     "lines": [
+      "Plans and",
+      "credits."
+     ],
+     "kicker": "Docs \u00b7 Lesson 10"
+    },
+    {
+     "kind": "clips",
+     "at": 4.99,
+     "len": 5.52,
+     "kicker": "Lesson 10",
+     "text": "Check your balance.",
+     "hi": [
+      "balance."
+     ],
+     "shots": [
+      {
+       "file": "docs/build-95_5-98.mp4",
+       "span": 2.5,
+       "len": 5.52,
+       "zoom": [
+        0.13,
+        0.42,
+        1.6
+       ],
+       "px": 0.15,
+       "label": "Credits",
+       "rec": "build",
+       "from": 95.5,
+       "to": 98
+      }
+     ]
+    },
+    {
+     "kind": "clips",
+     "at": 10.51,
+     "len": 5.27,
+     "kicker": "Lesson 10",
+     "text": "Pick a plan or top up.",
+     "hi": [
+      "top"
+     ],
+     "shots": [
+      {
+       "file": "docs/build-98-112.mp4",
+       "span": 14,
+       "len": 5.27,
+       "zoom": [
+        0.5,
+        0.5,
+        1.25
+       ],
+       "px": 0.5,
+       "label": "Plans & top-ups",
+       "rec": "build",
+       "from": 98,
+       "to": 112
+      }
+     ]
+    },
+    {
+     "kind": "clips",
+     "at": 15.78,
+     "len": 6.78,
+     "kicker": "Lesson 10",
+     "text": "Pay your way.",
+     "hi": [
+      "way."
+     ],
+     "shots": [
+      {
+       "file": "tut/doc-10.mp4",
+       "span": 3.5,
+       "len": 6.78,
+       "zoom": [
+        0.27,
+        0.42,
+        1.55
+       ],
+       "px": 0.31,
+       "label": "Docs: Credits"
+      }
+     ]
+    },
+    {
+     "kind": "end",
+     "at": 22.56,
+     "len": 6.25
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "slug": "course",
+   "name": "Practice course: build a small app",
+   "done": 35.7,
+   "music": "music-docs-11.wav",
+   "voAt": [
+    0.3,
+    5.74,
+    11.71,
+    17.79,
+    22.65,
+    29.75
+   ],
+   "voSeconds": [
+    4.44,
+    4.97,
+    5.08,
+    3.86,
+    6.1,
+    4.65
+   ],
+   "voFiles": [
+    "vo-docs/11-00.wav",
+    "vo-docs/11-01.wav",
+    "vo-docs/11-02.wav",
+    "vo-docs/11-03.wav",
+    "vo-docs/11-04.wav",
+    "vo-docs/end.wav"
+   ],
+   "scenes": [
+    {
+     "kind": "title",
+     "at": 0,
+     "len": 5.44,
+     "lines": [
+      "Practice",
+      "course."
+     ],
+     "kicker": "Docs \u00b7 Lesson 11"
+    },
+    {
+     "kind": "clips",
+     "at": 5.44,
+     "len": 5.97,
+     "kicker": "Lesson 11",
+     "text": "Lesson 1: one screen.",
+     "hi": [
+      "screen."
+     ],
+     "shots": [
+      {
+       "file": "docs/build-4-48.mp4",
+       "span": 44,
+       "len": 5.97,
+       "zoom": [
+        0.6,
+        0.42,
+        1.6
+       ],
+       "px": 0.52,
+       "label": "Start a project",
+       "rec": "build",
+       "from": 4,
+       "to": 48
+      }
+     ]
+    },
+    {
+     "kind": "clips",
+     "at": 11.41,
+     "len": 6.08,
+     "kicker": "Lesson 11",
+     "text": "Lesson 2: save data.",
+     "hi": [
+      "data."
+     ],
+     "shots": [
+      {
+       "file": "docs/settings-20-24.mp4",
+       "span": 4,
+       "len": 6.08,
+       "zoom": [
+        0.6,
+        0.35,
+        1.5
+       ],
+       "px": 0.6,
+       "label": "Database",
+       "rec": "settings",
+       "from": 20,
+       "to": 24
+      }
+     ]
+    },
+    {
+     "kind": "clips",
+     "at": 17.49,
+     "len": 4.86,
+     "kicker": "Lesson 11",
+     "text": "Lesson 3: phone and accounts.",
+     "hi": [
+      "phone"
+     ],
+     "shots": [
+      {
+       "file": "docs/build-321-345.mp4",
+       "span": 24,
+       "len": 4.86,
+       "zoom": [
+        0.59,
+        0.5,
+        1.6
+       ],
+       "px": 0.59,
+       "label": "Phone width",
+       "rec": "build",
+       "from": 321,
+       "to": 345
+      }
+     ]
+    },
+    {
+     "kind": "clips",
+     "at": 22.35,
+     "len": 7.1,
+     "kicker": "Lesson 11",
+     "text": "Lesson 4: publish.",
+     "hi": [
+      "publish."
+     ],
+     "shots": [
+      {
+       "file": "docs/settings-0-6.mp4",
+       "span": 6,
+       "len": 7.1,
+       "zoom": [
+        0.84,
+        0.32,
+        1.7
+       ],
+       "px": 0.82,
+       "label": "Publish",
+       "rec": "settings",
+       "from": 0,
+       "to": 6
+      }
+     ]
+    },
+    {
+     "kind": "end",
+     "at": 29.45,
+     "len": 6.25
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "slug": "troubleshooting",
+   "name": "Troubleshooting",
+   "done": 36.28,
+   "music": "music-docs-12.wav",
+   "voAt": [
+    0.3,
+    4.54,
+    11.24,
+    17.94,
+    22.65,
+    30.33
+   ],
+   "voSeconds": [
+    3.24,
+    5.7,
+    5.7,
+    3.71,
+    6.68,
+    4.65
+   ],
+   "voFiles": [
+    "vo-docs/12-00.wav",
+    "vo-docs/12-01.wav",
+    "vo-docs/12-02.wav",
+    "vo-docs/12-03.wav",
+    "vo-docs/12-04.wav",
+    "vo-docs/end.wav"
+   ],
+   "scenes": [
+    {
+     "kind": "title",
+     "at": 0,
+     "len": 4.24,
+     "lines": [
+      "Trouble-",
+      "shooting."
+     ],
+     "kicker": "Docs \u00b7 Lesson 12"
+    },
+    {
+     "kind": "clips",
+     "at": 4.24,
+     "len": 6.7,
+     "kicker": "Lesson 12 \u00b7 Troubleshooting",
+     "text": "Empty repository list?",
+     "hi": [
+      "Empty"
+     ],
+     "shots": [
+      {
+       "file": "docs/settings-266-296.mp4",
+       "span": 30,
+       "len": 6.7,
+       "zoom": [
+        0.5,
+        0.45,
+        1.4
+       ],
+       "px": 0.5,
+       "label": "GitHub access",
+       "rec": "settings",
+       "from": 266,
+       "to": 296
+      }
+     ]
+    },
+    {
+     "kind": "clips",
+     "at": 10.94,
+     "len": 6.7,
+     "kicker": "Lesson 12 \u00b7 Troubleshooting",
+     "text": "Preview failing?",
+     "hi": [
+      "failing?"
+     ],
+     "shots": [
+      {
+       "file": "tut/doc-12.mp4",
+       "span": 3.5,
+       "len": 6.7,
+       "zoom": [
+        0.27,
+        0.42,
+        1.55
+       ],
+       "px": 0.31,
+       "label": "Docs: Troubleshooting"
+      }
+     ]
+    },
+    {
+     "kind": "clips",
+     "at": 17.64,
+     "len": 4.71,
+     "kicker": "Lesson 12 \u00b7 Troubleshooting",
+     "text": "Missing project?",
+     "hi": [
+      "Missing"
+     ],
+     "shots": [
+      {
+       "file": "docs/gallery-120-136.mp4",
+       "span": 16,
+       "len": 4.71,
+       "zoom": [
+        0.5,
+        0.4,
+        1.1
+       ],
+       "px": 0.4,
+       "label": "My projects",
+       "rec": "gallery",
+       "from": 120,
+       "to": 136
+      }
+     ]
+    },
+    {
+     "kind": "clips",
+     "at": 22.35,
+     "len": 7.68,
+     "kicker": "Lesson 12 \u00b7 Troubleshooting",
+     "text": "Still stuck?",
+     "hi": [
+      "stuck?"
+     ],
+     "shots": [
+      {
+       "file": "docs/gallery-324-330.mp4",
+       "span": 6,
+       "len": 7.68,
+       "zoom": [
+        0.5,
+        0.4,
+        1.3
+       ],
+       "px": 0.45,
+       "label": "Help & Support",
+       "rec": "gallery",
+       "from": 324,
+       "to": 330
+      }
+     ]
+    },
+    {
+     "kind": "end",
+     "at": 30.03,
+     "len": 6.25
+    }
+   ]
+  },
+  {
+   "n": 13,
+   "slug": "pricing",
+   "name": "Pricing plans",
+   "done": 30.92,
+   "music": "music-docs-13.wav",
+   "voAt": [
+    0.3,
+    4.71,
+    10.92,
+    19.58,
+    24.97
+   ],
+   "voSeconds": [
+    3.41,
+    5.21,
+    7.66,
+    4.39,
+    4.65
+   ],
+   "voFiles": [
+    "vo-docs/13-00.wav",
+    "vo-docs/13-01.wav",
+    "vo-docs/13-02.wav",
+    "vo-docs/13-03.wav",
+    "vo-docs/end.wav"
+   ],
+   "scenes": [
+    {
+     "kind": "title",
+     "at": 0,
+     "len": 4.41,
+     "lines": [
+      "Pricing",
+      "plans."
+     ],
+     "kicker": "Docs \u00b7 Lesson 13"
+    },
+    {
+     "kind": "clips",
+     "at": 4.41,
+     "len": 6.21,
+     "kicker": "Lesson 13 \u00b7 Pricing plans",
+     "text": "Start free.",
+     "hi": [
+      "free."
+     ],
+     "shots": [
+      {
+       "file": "tut/doc-13.mp4",
+       "span": 3.5,
+       "len": 6.21,
+       "zoom": [
+        0.27,
+        0.42,
+        1.55
+       ],
+       "px": 0.31,
+       "label": "Docs: Pricing"
+      }
+     ]
+    },
+    {
+     "kind": "clips",
+     "at": 10.62,
+     "len": 8.66,
+     "kicker": "Lesson 13 \u00b7 Pricing plans",
+     "text": "Starter, Pro, Team.",
+     "hi": [
+      "Pro,"
+     ],
+     "shots": [
+      {
+       "file": "docs/build-98-112.mp4",
+       "span": 14,
+       "len": 8.66,
+       "zoom": [
+        0.5,
+        0.5,
+        1.25
+       ],
+       "px": 0.5,
+       "label": "Plans",
+       "rec": "build",
+       "from": 98,
+       "to": 112
+      }
+     ]
+    },
+    {
+     "kind": "clips",
+     "at": 19.28,
+     "len": 5.39,
+     "kicker": "Lesson 13 \u00b7 Pricing plans",
+     "text": "Your currency.",
+     "hi": [
+      "currency."
+     ],
+     "shots": [
+      {
+       "file": "docs/build-95_5-98.mp4",
+       "span": 2.5,
+       "len": 5.39,
+       "zoom": [
+        0.13,
+        0.42,
+        1.6
+       ],
+       "px": 0.15,
+       "label": "Credits",
+       "rec": "build",
+       "from": 95.5,
+       "to": 98
+      }
+     ]
+    },
+    {
+     "kind": "end",
+     "at": 24.67,
+     "len": 6.25
+    }
+   ]
+  },
+  {
+   "n": 14,
+   "slug": "contact",
+   "name": "Contact support",
+   "done": 28.97,
+   "music": "music-docs-14.wav",
+   "voAt": [
+    0.3,
+    4.91,
+    10.5,
+    16.96,
+    23.02
+   ],
+   "voSeconds": [
+    3.61,
+    4.59,
+    5.46,
+    5.06,
+    4.65
+   ],
+   "voFiles": [
+    "vo-docs/14-00.wav",
+    "vo-docs/14-01.wav",
+    "vo-docs/14-02.wav",
+    "vo-docs/14-03.wav",
+    "vo-docs/end.wav"
+   ],
+   "scenes": [
+    {
+     "kind": "title",
+     "at": 0,
+     "len": 4.61,
+     "lines": [
+      "Contact",
+      "support."
+     ],
+     "kicker": "Docs \u00b7 Lesson 14"
+    },
+    {
+     "kind": "clips",
+     "at": 4.61,
+     "len": 5.59,
+     "kicker": "Lesson 14 \u00b7 Contact support",
+     "text": "Send a message.",
+     "hi": [
+      "message."
+     ],
+     "shots": [
+      {
+       "file": "docs/gallery-324-330.mp4",
+       "span": 6,
+       "len": 5.59,
+       "zoom": [
+        0.5,
+        0.4,
+        1.3
+       ],
+       "px": 0.45,
+       "label": "Contact support",
+       "rec": "gallery",
+       "from": 324,
+       "to": 330
+      }
+     ]
+    },
+    {
+     "kind": "clips",
+     "at": 10.2,
+     "len": 6.46,
+     "kicker": "Lesson 14 \u00b7 Contact support",
+     "text": "Pick a topic.",
+     "hi": [
+      "topic."
+     ],
+     "shots": [
+      {
+       "file": "tut/doc-14.mp4",
+       "span": 3.5,
+       "len": 6.46,
+       "zoom": [
+        0.27,
+        0.42,
+        1.55
+       ],
+       "px": 0.31,
+       "label": "Docs: Contact"
+      }
+     ]
+    },
+    {
+     "kind": "clips",
+     "at": 16.66,
+     "len": 6.06,
+     "kicker": "Lesson 14 \u00b7 Contact support",
+     "text": "We reply by email.",
+     "hi": [
+      "email."
+     ],
+     "shots": [
+      {
+       "file": "docs/gallery-318-324.mp4",
+       "span": 6,
+       "len": 6.06,
+       "zoom": [
+        0.4,
+        0.35,
+        1.3
+       ],
+       "px": 0.35,
+       "label": "Docs",
+       "rec": "gallery",
+       "from": 318,
+       "to": 324
+      }
+     ]
+    },
+    {
+     "kind": "end",
+     "at": 22.72,
+     "len": 6.25
+    }
+   ]
+  }
+ ]
+}
