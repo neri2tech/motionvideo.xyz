@@ -26,6 +26,8 @@ without the MotionVideo brand font.
 | `BuildozifyDemoVertical` | 1080x1920 | 38 s at 60 fps, light SaaS explainer, music only |
 | `BuildozifyDemoVoice` | 1920x1080 | 40.5 s at 60 fps, the explainer with voiceover, logo colours |
 | `BuildozifyDemoVoiceVertical` | 1080x1920 | 40.5 s at 60 fps, the explainer with voiceover, logo colours |
+| `BuildozifyUi` | 1920x1080 | 38 s at 60 fps, UI animation with voiceover and gradient type |
+| `BuildozifyUiVertical` | 1080x1920 | 38 s at 60 fps, UI animation with voiceover and gradient type |
 
 `BuildozifyHype` is a fast kinetic-type cut (problem, prompt, app montage,
 publish, logo). `BuildozifyStory` is a narrated feature film: apps you can
@@ -106,6 +108,14 @@ orange glow" is typed, and it restyles; Publish; the mark. The cut is in
 orange highlights, peach in the glows. Its shots are stretched to the lines
 (`DV`, `EV` and `VO_DEMO` in `demo.ts`); line 5 is split into `05a.wav` and
 `05b.wav` so "Click any part of your app" lands on the click.
+
+`BuildozifyUi` is a 38 s UI animation at 60 fps with a voiceover
+(`public/buildozify/vo-ui`): quick blur cuts between a blurred blue, violet
+and orange field, a glossy blue ribbon and a cool light canvas; bold type in
+the logo gradient; and real screenshots in 3D: the live composer, a giant
+Generate button, code and build steps, the security, SEO, backlinks, domain
+and email screens in a carousel, apps orbiting, Publish, the payment sheets,
+and a dark stage with light rays. The cut is in `ui.ts`.
 
 ## Build
 

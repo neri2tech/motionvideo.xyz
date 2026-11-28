@@ -14,6 +14,8 @@ import { BuildozifyAd } from "./Ad";
 import { DURATION as AD_DURATION } from "./ad";
 import { BuildozifyAfrica } from "./Africa";
 import { BuildozifyPromo } from "./Promo";
+import { BuildozifyUi } from "./Ui";
+import { DURATION as UI_DURATION, FPS as UI_FPS } from "./ui";
 import { BuildozifyDemo, BuildozifyDemoVoice } from "./Demo";
 import { DURATION as DEMO_DURATION, DURATION_VOICE as DEMO_VOICE_DURATION, FPS as DEMO_FPS } from "./demo";
 import { DURATION as PROMO_DURATION } from "./promo";
@@ -69,5 +71,7 @@ export const BuildozifyRoot = () => (
     <Composition id="BuildozifyDemoVertical" component={BuildozifyDemo} durationInFrames={DEMO_DURATION} fps={DEMO_FPS} width={1080} height={1920} />
     <Composition id="BuildozifyDemoVoice" component={BuildozifyDemoVoice} durationInFrames={DEMO_VOICE_DURATION} fps={DEMO_FPS} width={1920} height={1080} />
     <Composition id="BuildozifyDemoVoiceVertical" component={BuildozifyDemoVoice} durationInFrames={DEMO_VOICE_DURATION} fps={DEMO_FPS} width={1080} height={1920} />
+    <Composition id="BuildozifyUi" component={BuildozifyUi} durationInFrames={UI_DURATION} fps={UI_FPS} width={1920} height={1080} />
+    <Composition id="BuildozifyUiVertical" component={BuildozifyUi} durationInFrames={UI_DURATION} fps={UI_FPS} width={1080} height={1920} />
   </Folder>
 );
