@@ -18,6 +18,8 @@ without the MotionVideo brand font.
 | `BuildozifyCrewVertical` | 1080x1920 | 43 s, robot-crew story with voices |
 | `BuildozifyAd` | 1920x1080 | 28 s, marketing spot with voiceover |
 | `BuildozifyAdVertical` | 1080x1920 | 28 s, marketing spot with voiceover |
+| `BuildozifyAfrica` | 1920x1080 | 31 s, editorial print spot for Africa, male voice |
+| `BuildozifyAfricaVertical` | 1080x1920 | 31 s, editorial print spot for Africa, male voice |
 
 `BuildozifyHype` is a fast kinetic-type cut (problem, prompt, app montage,
 publish, logo). `BuildozifyStory` is a narrated feature film: apps you can
@@ -63,6 +65,15 @@ slow brand aurora, colour wipes on the cuts, the composer and apps as floating
 3D cards, a bento grid of features (security, AI SEO, backlinks, domain,
 business email), the payment sheets fanned out, "Idea → Live. Today.", and a
 call to action. Voice in `public/buildozify/vo-ad`; the cut is in `ad.ts`.
+
+`BuildozifyAfrica` is a 31 s editorial spot on warm paper: Fraunces serif type
+(OFL, in `public/buildozify/fonts`), clay, ochre, forest and indigo, original
+geometric tiles that wipe across every cut, and apps framed in arches. Lagos,
+Nairobi, Accra and Johannesburg light up in a wall of city names, then
+"Africa is building.", describe, build anything, trust stamps (security, Google,
+domain), local currencies and mobile money, M-Pesa and card, and the end card.
+The voice in `public/buildozify/vo-africa` is a placeholder (Kokoro `am_onyx`);
+drop in other takes as `00.wav` to `05.wav` and move the beats in `africa.ts`.
 
 ## Build
 
